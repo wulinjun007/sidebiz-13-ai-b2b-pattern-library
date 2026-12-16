@@ -1,0 +1,22 @@
+{
+ "repo": "alphagov/govuk-design-system",
+ "commit": "0b37362dfa172a7b010b364c9f2c1ff613f989ba",
+ "commit_time": "2026-12-16T16:46:50Z",
+ "patterns": 35,
+ "fixed_sections": {
+  "When to use this pattern": 29,
+  "When not to use this pattern": 8,
+  "How it works": 29,
+  "Research on this pattern": 21
+ },
+ "all_four": [
+  "check-a-service-is-suitable",
+  "exit-a-page-quickly",
+  "interruption-pages",
+  "navigate-a-service",
+  "step-by-step-navigation",
+  "validation"
+ ],
+ "missing_when_not": 27,
+ "note": "本库卡片字段对照：问题≈When to use，反例≈When not to use，标准解法≈How it works，证据≈Research on this pattern"
+}

@@ -1,0 +1,236 @@
+{
+ "ant-design/x": {
+  "full": "ant-design/x",
+  "stars": "4880",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Craft AI-driven interface effortlessly🤖",
+  "sha": "45176a3d8ecff49c22cf12f9ce7dcfa649df873f",
+  "date": "2026-12-15T10:30:13Z"
+ },
+ "ant-design/ant-design": {
+  "full": "ant-design/ant-design",
+  "stars": "100615",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "An enterprise-class UI design language and React UI library",
+  "sha": "a86ff32721e55be887963433224368abf4d11664",
+  "date": "2026-12-16T09:31:40Z"
+ },
+ "ant-design/pro-components": {
+  "full": "ant-design/pro-components",
+  "stars": "4869",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "🏆 Use Ant Design like a Pro!",
+  "sha": "9e75c607d1ad95011a7eab7a774d106ba2634906",
+  "date": "2026-12-16T12:48:16Z"
+ },
+ "vercel/ai": {
+  "full": "vercel/ai",
+  "stars": "28595",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "The AI Toolkit for TypeScript. From the creators of Next.js",
+  "sha": "c4028a82cbd4f0b593f629a6d500cb4fd5fe122a",
+  "date": "2026-12-16T21:15:02Z"
+ },
+ "assistant-ui/assistant-ui": {
+  "full": "assistant-ui/assistant-ui",
+  "stars": "13660",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Typescript/React Library for AI Chat 💬🚀",
+  "sha": "7cd3559dd666731848c327baaa82cae28ad177cd",
+  "date": "2026-12-16T08:25:52Z"
+ },
+ "CopilotKit/CopilotKit": {
+  "full": "CopilotKit/CopilotKit",
+  "stars": "39304",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "The Frontend Stack for Agents & Generative UI. React",
+  "sha": "bbc3702f284b1fbb1d26274c444071d035e5c49f",
+  "date": "2026-12-16T15:11:19Z"
+ },
+ "open-webui/open-webui": {
+  "full": "open-webui/open-webui",
+  "stars": "161265",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "User-friendly AI Interface (Supports Ollama",
+  "sha": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+  "date": "2026-12-07T23:23:09Z"
+ },
+ "langchain-ai/agent-chat-ui": {
+  "full": "langchain-ai/agent-chat-ui",
+  "stars": "3247",
+  "lic": "MIT",
+  "archived": "true",
+  "desc": "🦜💬 Web app for interacting with any LangGraph agent (PY & TS) via a chat inter",
+  "sha": "0d21f7ff4c45287797e876dc6d8b150b6f277b1e",
+  "date": "2026-11-03T22:10:39Z"
+ },
+ "carbon-design-system/carbon": {
+  "full": "carbon-design-system/carbon",
+  "stars": "9702",
+  "lic": "Apache-2.0",
+  "archived": "false",
+  "desc": "A design system built by IBM",
+  "sha": "7f39a002e7652aafbf35baee38ab164798dc48fa",
+  "date": "2026-12-16T16:09:20Z"
+ },
+ "w3c/aria-practices": {
+  "full": "w3c/aria-practices",
+  "stars": "1374",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "WAI-ARIA Authoring Practices Guide (APG)",
+  "sha": "cd214bd34a458293874367971d546c7c08c0e5d7",
+  "date": "2026-12-16T20:24:42Z"
+ },
+ "dequelabs/axe-core": {
+  "full": "dequelabs/axe-core",
+  "stars": "8031",
+  "lic": "MPL-2.0",
+  "archived": "false",
+  "desc": "Accessibility engine for automated Web UI testing",
+  "sha": "2c38c3e16dc302b228424e60f42b3e8fa34c43ce",
+  "date": "2026-12-15T14:45:27Z"
+ },
+ "alphagov/govuk-design-system": {
+  "full": "alphagov/govuk-design-system",
+  "stars": "700",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "One place for service teams to find styles",
+  "sha": "0b37362dfa172a7b010b364c9f2c1ff613f989ba",
+  "date": "2026-12-16T16:46:50Z"
+ },
+ "TanStack/table": {
+  "full": "TanStack/table",
+  "stars": "28729",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table",
+  "sha": "9fd5282b5d7d62401a7b60bcef21e7d0675f49c8",
+  "date": "2026-12-07T21:03:41Z"
+ },
+ "refinedev/refine": {
+  "full": "refinedev/refine",
+  "stars": "36143",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "A React Framework for building  internal tools",
+  "sha": "2352eb5b6539e2f39ad9aef652279ad1dcf2c467",
+  "date": "2026-09-10T12:56:33Z"
+ },
+ "marmelab/react-admin": {
+  "full": "marmelab/react-admin",
+  "stars": "27030",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "A frontend Framework for single-page applications on top of REST/GraphQL APIs",
+  "sha": "179c38fe9dbbae23b2d7ac61ba7fa75e7f49b475",
+  "date": "2026-12-15T10:21:32Z"
+ },
+ "DouyinFE/semi-design": {
+  "full": "DouyinFE/semi-design",
+  "stars": "10840",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "🚀A modern",
+  "sha": "7db305200a2b0fd2b20f0559819f2fa55631e2ba",
+  "date": "2026-11-24T03:56:09Z"
+ },
+ "arco-design/arco-design": {
+  "full": "arco-design/arco-design",
+  "stars": "5786",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "A comprehensive React UI components library based on Arco Design",
+  "sha": "f8cc4be8ad838902f14df4ca53892dcaf0343068",
+  "date": "2026-12-16T05:05:27Z"
+ },
+ "Tencent/tdesign-vue-next": {
+  "full": "Tencent/tdesign-vue-next",
+  "stars": "2216",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "A Vue3.x UI components lib for TDesign.",
+  "sha": "eef462164654e9d1c1f8f77725d19b076a0ec5f7",
+  "date": "2026-12-16T11:05:34Z"
+ },
+ "primer/react": {
+  "full": "primer/react",
+  "stars": "3957",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "An implementation of GitHub's Primer Design System using React",
+  "sha": "3a87b767beab6427e343327fd8f1e93a6b6f1111",
+  "date": "2026-12-16T15:30:47Z"
+ },
+ "elastic/eui": {
+  "full": "elastic/eui",
+  "stars": "6391",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "Elastic UI Framework 🙌",
+  "sha": "0d4e04e6edb95596421994ec6fd46472780a96c4",
+  "date": "2026-12-16T12:41:07Z"
+ },
+ "shadcn-ui/ui": {
+  "full": "shadcn-ui/ui",
+  "stars": "130793",
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Composable",
+  "sha": "a934a52d241f9c6648a153680ea52bd13eb924a1",
+  "date": "2026-12-16T20:59:31Z"
+ },
+ "microsoft/fluentui": {
+  "full": "microsoft/fluentui",
+  "stars": "20475",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "Fluent UI web represents a collection of utilities",
+  "sha": "7c34a49aa66ec12846bc51a4a1ea6235bd9f3c27",
+  "date": "2026-12-16T20:52:40Z"
+ },
+ "ag-grid/ag-grid": {
+  "full": "ag-grid/ag-grid",
+  "stars": "15719",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "The best JavaScript Data Table for building Enterprise Applications. Supports Re",
+  "sha": "8ea5066aaf3ff9430e3016dfd7ce8d4f1df807be",
+  "date": "2026-12-16T19:16:43Z"
+ },
+ "microsoft/HAXPlaybook": {
+  "full": "microsoft/HAXPlaybook",
+  "stars": "62",
+  "lic": "MIT",
+  "archived": "true",
+  "desc": "The HAX Playbook is an interactive tool for generating interaction scenarios to ",
+  "sha": "fe264d5b286993572604526c32424123476605dc",
+  "date": "2021-05-11T16:41:38Z"
+ },
+ "lobehub/lobehub": {
+  "full": "lobehub/lobehub",
+  "stars": "86725",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team ",
+  "sha": "e98bafd75da622c38a14cb0f3593fa008797f101",
+  "date": "2026-12-16T17:41:09Z"
+ },
+ "vercel/chatbot": {
+  "full": "vercel/chatbot",
+  "stars": "21117",
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "A full-featured",
+  "sha": "a8989b522fa3672a2ae52f053105e40993b36ca1",
+  "date": "2026-11-03T18:02:13Z"
+ }
+}

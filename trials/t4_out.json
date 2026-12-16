@@ -1,0 +1,53 @@
+{
+ "table_core": "8.21.3",
+ "runs": [
+  {
+   "rows": 1000,
+   "filtered": 98,
+   "pageRows": 20,
+   "ms": {
+    "core": 14.8,
+    "filter": 6.7,
+    "sort": 1.1,
+    "page": 0.2,
+    "selectAll": 0.1,
+    "batch": 0.1
+   },
+   "selectPage": 20,
+   "selectAllAfterFilter": 98,
+   "approved": 98
+  },
+  {
+   "rows": 10000,
+   "filtered": 842,
+   "pageRows": 20,
+   "ms": {
+    "core": 103.4,
+    "filter": 17.8,
+    "sort": 3.9,
+    "page": 0,
+    "selectAll": 0.8,
+    "batch": 0.2
+   },
+   "selectPage": 20,
+   "selectAllAfterFilter": 842,
+   "approved": 842
+  },
+  {
+   "rows": 100000,
+   "filtered": 8230,
+   "pageRows": 20,
+   "ms": {
+    "core": 991.1,
+    "filter": 157.7,
+    "sort": 46.3,
+    "page": 0.1,
+    "selectAll": 11.9,
+    "batch": 2.8
+   },
+   "selectPage": 20,
+   "selectAllAfterFilter": 8230,
+   "approved": 8230
+  }
+ ]
+}

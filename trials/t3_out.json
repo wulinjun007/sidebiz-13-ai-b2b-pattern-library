@@ -1,0 +1,53 @@
+{
+ "x": "2.10.0",
+ "antd": "6.7.4",
+ "react": "19.3.1",
+ "bundleMs": 432,
+ "bundleKB": 800,
+ "pageErrors": [],
+ "dom": {
+  "bubbleLoading": {
+   "cls": [
+    "ant-bubble-loading"
+   ],
+   "text": "",
+   "ariaBusy": null
+  },
+  "bubbleError": {
+   "cls": []
+  },
+  "bubbleAbort": {
+   "cls": []
+  },
+  "chain": 3,
+  "chainText": "检索制度文件核对金额上限调用审批接口超时",
+  "sources": [
+   "报销管理办法（2026 版）",
+   "审批权限表"
+  ],
+  "think": "思考中正在检索报销制度…",
+  "senderButtons": [
+   {
+    "text": "Stop loading",
+    "aria": null,
+    "cls": "ant-btn css-13xtzji css-var-root ant-btn-circle ant-btn-text ant-btn-color-prima"
+   }
+  ],
+  "liveRegions": 0
+ },
+ "typing": {
+  "early": "超过五万元需要二级审批。",
+  "late": "超过五万元需要二级审批。"
+ },
+ "cancelClicked": "<button type=\"button\" class=\"ant-btn css-13xtzji css-var-root ant-btn-circle ant-btn-primary ant-btn-color-primary ant-b",
+ "cancelled": 1,
+ "axe": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "nodes": 3,
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "sample": ".ant-think-content"
+  }
+ ]
+}

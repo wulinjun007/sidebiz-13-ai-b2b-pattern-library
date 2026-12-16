@@ -1,0 +1,161 @@
+{
+ "url": "http://127.0.0.1:8913/demos.html",
+ "axe_version": "4.14.1",
+ "checks": [
+  {
+   "name": "流式：停止后保留已生成内容",
+   "pass": true,
+   "detail": {
+    "partial": 18,
+    "status": "已停止，保留了已生成的 18 个字"
+   }
+  },
+  {
+   "name": "流式：状态行在 aria-live 区域内",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "流式：继续生成接着写完",
+   "pass": true,
+   "detail": {
+    "len": 44
+   }
+  },
+  {
+   "name": "流式：首字超时显示超时而非“已停止”",
+   "pass": true,
+   "detail": {
+    "status": "响应超时：模型在 1.5 秒内没有返回内容（演示值）。可以重新生成。"
+   }
+  },
+  {
+   "name": "引用：展开后 aria-expanded=true 且面板可见",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "引用：键盘 Enter 可收起",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "对话框：打开后焦点进入对话框",
+   "pass": true,
+   "detail": {
+    "active": "dlgT"
+   }
+  },
+  {
+   "name": "对话框：Tab 在框内循环",
+   "pass": true,
+   "detail": {
+    "seq": [
+     "dlgOk",
+     "dlgNo",
+     "dlgOk",
+     "dlgNo",
+     "dlgOk"
+    ]
+   }
+  },
+  {
+   "name": "对话框：Shift+Tab 也不出框",
+   "pass": true,
+   "detail": {
+    "active": "dlgNo"
+   }
+  },
+  {
+   "name": "对话框：Esc 关闭并且焦点回到触发按钮",
+   "pass": true,
+   "detail": {
+    "id": "openDlg",
+    "open": false,
+    "status": "已取消，没有执行任何操作"
+   }
+  },
+  {
+   "name": "批量：本页全选后出现“选择全部 N 条筛选结果”",
+   "pass": true,
+   "detail": {
+    "banner": "已选 5 条（本页 5 条）。 选择全部 8 条筛选结果"
+   }
+  },
+  {
+   "name": "批量：范围扩大后横幅和按钮都写明条数",
+   "pass": true,
+   "detail": {
+    "banner": "已选全部 8 条筛选结果。",
+    "button": "批量通过 8 条"
+   }
+  },
+  {
+   "name": "批量：部分选中时表头复选框为 mixed",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "筛选：新增条件后条件标签和条数同步",
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "没有符合「部门：财务 + 金额 > 80,000」的记录。去掉「金额 > 80,000」有 8 条。 去掉这个条件",
+    "count": "共 0 条",
+    "chips": 2
+   }
+  },
+  {
+   "name": "空结果：说明是哪个条件导致，并给出去掉后的条数",
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "没有符合「部门：财务 + 金额 > 80,000」的记录。去掉「金额 > 80,000」有 8 条。 去掉这个条件",
+    "count": "共 0 条",
+    "chips": 2
+   }
+  },
+  {
+   "name": "空结果：一键去掉条件后恢复",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "反向对照：无名称按钮被 axe 检出（button-name）",
+   "pass": true,
+   "detail": {
+    "ids": [
+     "button-name"
+    ]
+   }
+  }
+ ],
+ "axe": {
+  "initial": [],
+  "dialog-open": [],
+  "batch-selected": [],
+  "empty": [],
+  "negative-control": [
+   {
+    "id": "button-name",
+    "impact": "critical",
+    "nodes": 1,
+    "target": [
+     "#neg"
+    ]
+   }
+  ]
+ },
+ "pageErrors": [],
+ "summary": {
+  "checks": 17,
+  "passed": 17,
+  "axe_violations": {
+   "initial": 0,
+   "dialog-open": 0,
+   "batch-selected": 0,
+   "empty": 0,
+   "negative-control": 1
+  }
+ }
+}

@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13 · 可运行线框（6 个模式）</title><link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css"></head><body>
+<main><section><div class="drawer"><header class="sh"><span class="no">DEMO</span><div><h1 style="font-size:30px">可运行线框：6 个模式</h1><p class="lead">自制线框，数据全部虚构。每个线框都按 WAI-ARIA APG 的键盘规范实现，并用 axe-core 扫描（trials/t1）。<a href="index.html#tool">回到检索台</a></p></div></header>
+
+<div class="demo" id="d-stream"><h2 style="font-size:18px">1 流式回答与停止生成</h2>
+<div class="chatlog" id="answer"></div>
+<p class="status-line" id="streamStatus" aria-live="polite"></p>
+<p><button class="btn" id="sendBtn" type="button">发送：报销怎么审批？</button> <button class="btn ghost" id="contBtn" type="button" hidden>继续生成</button> <label class="small"><input type="checkbox" id="slowCk"> 模拟首字超时</label></p></div>
+
+<div class="demo" id="d-cite"><h2 style="font-size:18px">2 行内引用与来源面板</h2>
+<p>超过五万元的报销需要二级审批<button class="cite" type="button" aria-expanded="false" aria-controls="src1" id="c1">来源 1</button>，审批结果在两个工作日内通知<button class="cite" type="button" aria-expanded="false" aria-controls="src2" id="c2">来源 2</button>。</p>
+<div id="src1" hidden class="banner">[1] 报销管理办法（虚构）§4.2：单笔超过 50,000 元，由部门负责人和财务负责人依次审批。</div>
+<div id="src2" hidden class="banner">[2] 审批时效说明（虚构）：审批节点停留超过 2 个工作日，系统提醒申请人可催办。</div></div>
+
+<div class="demo" id="d-approve"><h2 style="font-size:18px">3 AI 执行操作前的人工确认（模态对话框）</h2>
+<p>AI 建议：为 3 位员工创建报销工单。</p><button class="btn" id="openDlg" type="button">查看并确认操作</button>
+<p class="status-line" id="approveStatus" role="status"></p></div>
+
+<div class="demo" id="d-batch"><h2 style="font-size:18px">4 批量选择与范围说明 + 5 筛选条件</h2>
+<div id="chips" aria-label="已生效的筛选"></div>
+<p class="status-line" id="count" aria-live="polite"></p>
+<div class="banner" id="selBanner" hidden></div>
+<table><caption class="small" style="text-align:left">待审批报销（虚构数据）</caption><thead><tr><th scope="col"><input type="checkbox" id="pageAll" aria-label="选择本页全部"></th><th scope="col">申请人</th><th scope="col">部门</th><th scope="col">金额</th></tr></thead><tbody id="tb"></tbody></table>
+<p><button class="btn" id="batchOk" type="button" disabled>批量通过</button> <button class="btn ghost" id="addFilter" type="button">加筛选：金额 &gt; 80,000</button></p>
+<div id="empty" hidden class="banner" role="status"></div></div>
+</div></section></main>
+<div id="modalRoot"></div>
+<script src="demos.js"></script></body></html>

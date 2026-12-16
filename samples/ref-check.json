@@ -1,0 +1,87 @@
+{
+ "checked_shanghai": "2026-12-17 06:21",
+ "first_check": {
+  "checked_shanghai": "2026-12-17 06:09",
+  "result": "18/19 返回 200；tanstack-sel（https://tanstack.com/table/latest/docs/guide/row-selection）GET 404，已换成 v8 文档"
+ },
+ "ok": 19,
+ "total": 19,
+ "res": {
+  "apg-disclosure": {
+   "u": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+   "s": 200
+  },
+  "wcag-timing": {
+   "u": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html",
+   "s": 200
+  },
+  "apg-grid": {
+   "u": "https://www.w3.org/WAI/ARIA/apg/patterns/grid/",
+   "s": 200
+  },
+  "wcag-status": {
+   "u": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+   "s": 200
+  },
+  "apg-alert": {
+   "u": "https://www.w3.org/WAI/ARIA/apg/patterns/alert/",
+   "s": 200
+  },
+  "apg-checkbox": {
+   "u": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+   "s": 200
+  },
+  "apg-dialog": {
+   "u": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+   "s": 200
+  },
+  "gov-check": {
+   "u": "https://design-system.service.gov.uk/patterns/check-answers/",
+   "s": 200
+  },
+  "gov-patterns": {
+   "u": "https://design-system.service.gov.uk/patterns/",
+   "s": 200
+  },
+  "gov-valid": {
+   "u": "https://design-system.service.gov.uk/patterns/validation/",
+   "s": 200
+  },
+  "pair": {
+   "u": "https://pair.withgoogle.com/guidebook/",
+   "s": 200
+  },
+  "nng-rt": {
+   "u": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+   "s": 200
+  },
+  "antx": {
+   "u": "https://x.ant.design/",
+   "s": 200
+  },
+  "hax": {
+   "u": "https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/",
+   "s": 200
+  },
+  "ai-sdk-stop": {
+   "u": "https://ai-sdk.dev/docs/advanced/stopping-streams",
+   "s": 200
+  },
+  "antd-table": {
+   "u": "https://ant.design/components/table",
+   "s": 200
+  },
+  "antd-empty": {
+   "u": "https://ant.design/components/empty",
+   "s": 200
+  },
+  "tanstack-sel": {
+   "u": "https://tanstack.com/table/v8/docs/guide/row-selection",
+   "s": 200
+  },
+  "carbon-ai": {
+   "u": "https://carbondesignsystem.com/guidelines/carbon-for-ai/",
+   "s": 200
+  }
+ }
+}

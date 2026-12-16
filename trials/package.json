@@ -1,0 +1,26 @@
+{
+  "name": "trials",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@ant-design/x": "^2.10.0",
+    "@tanstack/table-core": "^8.21.3",
+    "ai": "^7.1.9",
+    "antd": "^6.7.4",
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

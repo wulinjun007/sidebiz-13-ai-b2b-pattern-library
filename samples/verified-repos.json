@@ -1,0 +1,204 @@
+{
+ "retrieved_shanghai": "2026-12-17 06:03 前（raw-info.json 写入于 06:02:58）",
+ "method": "searchRepositories repo:精确查询 + listCommits perPage=1",
+ "included": [
+  {
+   "name": "ant-design/x",
+   "stars": 4880,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "45176a3d8ecff49c22cf12f9ce7dcfa649df873f",
+   "commit_time_utc": "2026-12-15T10:30:13Z"
+  },
+  {
+   "name": "vercel/ai",
+   "stars": 28595,
+   "license": "NOASSERTION",
+   "archived": "false",
+   "latest_commit": "c4028a82cbd4f0b593f629a6d500cb4fd5fe122a",
+   "commit_time_utc": "2026-12-16T21:15:02Z"
+  },
+  {
+   "name": "w3c/aria-practices",
+   "stars": 1374,
+   "license": "NOASSERTION",
+   "archived": "false",
+   "latest_commit": "cd214bd34a458293874367971d546c7c08c0e5d7",
+   "commit_time_utc": "2026-12-16T20:24:42Z"
+  },
+  {
+   "name": "dequelabs/axe-core",
+   "stars": 8031,
+   "license": "MPL-2.0",
+   "archived": "false",
+   "latest_commit": "2c38c3e16dc302b228424e60f42b3e8fa34c43ce",
+   "commit_time_utc": "2026-12-15T14:45:27Z"
+  },
+  {
+   "name": "alphagov/govuk-design-system",
+   "stars": 700,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "0b37362dfa172a7b010b364c9f2c1ff613f989ba",
+   "commit_time_utc": "2026-12-16T16:46:50Z"
+  },
+  {
+   "name": "TanStack/table",
+   "stars": 28729,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "9fd5282b5d7d62401a7b60bcef21e7d0675f49c8",
+   "commit_time_utc": "2026-12-07T21:03:41Z"
+  },
+  {
+   "name": "assistant-ui/assistant-ui",
+   "stars": 13660,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "7cd3559dd666731848c327baaa82cae28ad177cd",
+   "commit_time_utc": "2026-12-16T08:25:52Z"
+  },
+  {
+   "name": "CopilotKit/CopilotKit",
+   "stars": 39304,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "bbc3702f284b1fbb1d26274c444071d035e5c49f",
+   "commit_time_utc": "2026-12-16T15:11:19Z"
+  },
+  {
+   "name": "carbon-design-system/carbon",
+   "stars": 9702,
+   "license": "Apache-2.0",
+   "archived": "false",
+   "latest_commit": "7f39a002e7652aafbf35baee38ab164798dc48fa",
+   "commit_time_utc": "2026-12-16T16:09:20Z"
+  },
+  {
+   "name": "ant-design/pro-components",
+   "stars": 4869,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "9e75c607d1ad95011a7eab7a774d106ba2634906",
+   "commit_time_utc": "2026-12-16T12:48:16Z"
+  },
+  {
+   "name": "ant-design/ant-design",
+   "stars": 100615,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "a86ff32721e55be887963433224368abf4d11664",
+   "commit_time_utc": "2026-12-16T09:31:40Z"
+  },
+  {
+   "name": "marmelab/react-admin",
+   "stars": 27030,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "179c38fe9dbbae23b2d7ac61ba7fa75e7f49b475",
+   "commit_time_utc": "2026-12-15T10:21:32Z"
+  },
+  {
+   "name": "open-webui/open-webui",
+   "stars": 161265,
+   "license": "NOASSERTION",
+   "archived": "false",
+   "latest_commit": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+   "commit_time_utc": "2026-12-07T23:23:09Z"
+  },
+  {
+   "name": "refinedev/refine",
+   "stars": 36143,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "2352eb5b6539e2f39ad9aef652279ad1dcf2c467",
+   "commit_time_utc": "2026-09-10T12:56:33Z"
+  },
+  {
+   "name": "lobehub/lobehub",
+   "stars": 86725,
+   "license": "NOASSERTION",
+   "archived": "false",
+   "latest_commit": "e98bafd75da622c38a14cb0f3593fa008797f101",
+   "commit_time_utc": "2026-12-16T17:41:09Z"
+  },
+  {
+   "name": "vercel/chatbot",
+   "stars": 21117,
+   "license": "NOASSERTION",
+   "archived": "false",
+   "latest_commit": "a8989b522fa3672a2ae52f053105e40993b36ca1",
+   "commit_time_utc": "2026-11-03T18:02:13Z"
+  },
+  {
+   "name": "primer/react",
+   "stars": 3957,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "3a87b767beab6427e343327fd8f1e93a6b6f1111",
+   "commit_time_utc": "2026-12-16T15:30:47Z"
+  },
+  {
+   "name": "DouyinFE/semi-design",
+   "stars": 10840,
+   "license": "NOASSERTION",
+   "archived": "false",
+   "latest_commit": "7db305200a2b0fd2b20f0559819f2fa55631e2ba",
+   "commit_time_utc": "2026-11-24T03:56:09Z"
+  },
+  {
+   "name": "ag-grid/ag-grid",
+   "stars": 15719,
+   "license": "NOASSERTION",
+   "archived": "false",
+   "latest_commit": "8ea5066aaf3ff9430e3016dfd7ce8d4f1df807be",
+   "commit_time_utc": "2026-12-16T19:16:43Z"
+  },
+  {
+   "name": "shadcn-ui/ui",
+   "stars": 130793,
+   "license": "MIT",
+   "archived": "false",
+   "latest_commit": "a934a52d241f9c6648a153680ea52bd13eb924a1",
+   "commit_time_utc": "2026-12-16T20:59:31Z"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "microsoft/HAXPlaybook",
+   "reason": "仓库已归档（最近提交 2021-05）；HAX 指南本身作为规范链接引用",
+   "latest_commit": "fe264d5b286993572604526c32424123476605dc",
+   "commit_time_utc": "2021-05-11T16:41:38Z"
+  },
+  {
+   "name": "langchain-ai/agent-chat-ui",
+   "reason": "仓库已归档（archived=true）",
+   "latest_commit": "0d21f7ff4c45287797e876dc6d8b150b6f277b1e",
+   "commit_time_utc": "2026-11-03T22:10:39Z"
+  },
+  {
+   "name": "elastic/eui",
+   "reason": "与 Ant Design、Carbon 定位重叠，许可证 NOASSERTION",
+   "latest_commit": "0d4e04e6edb95596421994ec6fd46472780a96c4",
+   "commit_time_utc": "2026-12-16T12:41:07Z"
+  },
+  {
+   "name": "arco-design/arco-design",
+   "reason": "与 Ant Design 定位重叠",
+   "latest_commit": "f8cc4be8ad838902f14df4ca53892dcaf0343068",
+   "commit_time_utc": "2026-12-16T05:05:27Z"
+  },
+  {
+   "name": "Tencent/tdesign-vue-next",
+   "reason": "Vue 实现，与已收录的中文 B 端组件重叠",
+   "latest_commit": "eef462164654e9d1c1f8f77725d19b076a0ec5f7",
+   "commit_time_utc": "2026-12-16T11:05:34Z"
+  },
+  {
+   "name": "microsoft/fluentui",
+   "reason": "与 Carbon、Primer 定位重叠",
+   "latest_commit": "7c34a49aa66ec12846bc51a4a1ea6235bd9f3c27",
+   "commit_time_utc": "2026-12-16T20:52:40Z"
+  }
+ ]
+}

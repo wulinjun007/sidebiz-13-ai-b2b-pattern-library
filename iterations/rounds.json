@@ -1,0 +1,42 @@
+[
+ {
+  "r": 1,
+  "title": "引用链接逐条核验",
+  "found": "19 条公开规范链接里，TanStack Table 的行选择文档（/table/latest/docs/guide/row-selection）返回 404，卡片里点开是死链。",
+  "change": "换成和实测版本一致的 v8 文档 /table/v8/docs/guide/row-selection，标题改为「TanStack Table v8：Row Selection Guide」。",
+  "check": "httpFetch 逐条 HEAD（失败再 GET），结果写入 samples/ref-check.json",
+  "result": "首次 18/19 → 现在 19/19 返回 200"
+ },
+ {
+  "r": 2,
+  "title": "可运行线框的空状态没被测到",
+  "found": "t1 第一次 16/16 全过，但「空结果」分支其实没有触发：加了「金额 > 60,000」后财务部门仍有记录，空状态那段代码从没跑过，全过是假象。",
+  "change": "把演示条件改成「金额 > 80,000」（虚构数据最高 75,000），保证能进入空状态；空状态写明是哪个条件导致、去掉后有几条。",
+  "check": "node trials/t1_a11y_demos.mjs",
+  "result": "17/17 通过，新增的 empty 页面状态 axe 0 违规"
+ },
+ {
+  "r": 3,
+  "title": "整站可访问性",
+  "found": "index.html 的 axe 扫描报 aria-required-children：三分支总图的 role=tablist 里混进了「逐步播放」这个普通按钮。",
+  "change": "把「逐步播放」移出 tablist，单独放一行；三个分支按钮补 aria-selected。",
+  "check": "trials/shot13.mjs 中的 axe（wcag2a/2aa/21aa/22aa）",
+  "result": "1 条违规 → 0"
+ },
+ {
+  "r": 4,
+  "title": "移动端版式",
+  "found": "390 宽截图里，底部缺口条换成 4 行，占了约 190px（视口的 22%）；卡片正面是绝对定位，固定 420px 高度，宽屏上底部空一截，窄屏有被裁切的风险；首屏三个数字卡竖排，占满一屏。",
+  "change": "卡片正面改为正常文档流撑开高度，背面绝对定位并可滚动；移动端缺口条隐藏产品名输入、按钮缩小；数字卡改为 3 列。",
+  "check": "shot13 新增两项：卡片正面 scrollHeight ≤ clientHeight；移动端缺口条高度 ≤ 15% 视口",
+  "result": "缺口条 70px（8.3%）；20 张卡正面均无裁切；shot13 31/31"
+ },
+ {
+  "r": 5,
+  "title": "文案去 AI 味",
+  "found": "思维模型表第三栏 20 行全是「已覆盖」，读者无法核对；卡片里两处用了破折号「——」；「组成一个闭环」是套话。",
+  "change": "第三栏改名「在哪里看」，逐条写到具体小节或卡片；破折号改成冒号；「闭环」改为「四样互相对应」。",
+  "check": "脚本扫描页面正文（第 09 节本身除外）中的 22 个套话词（赋能、助力、一站式、闭环、破折号、感叹号、已覆盖等）",
+  "result": "套话命中 4 处（破折号 2、闭环 2）→ 0；「已覆盖」20 → 0"
+ }
+]
