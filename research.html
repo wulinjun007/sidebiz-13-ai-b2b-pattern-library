@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>研究档案 · 方向 13 · AI 产品与 B 端交互模式库</title>
+  <meta name="description" content="方向 13 完整研究档案：需求重写、四档年薪、GitHub 20 个项目评估、第一性原理、20 项风险、思维模型、五轮去 AI 味迭代与数据验证。">
+  <meta name="theme-color" content="#f5f5f7">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="research-body">
+  <header class="research-top">
+    <div class="research-top-in">
+      <a class="research-brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Pattern 13 · 研究档案</span>
+      </a>
+      <nav class="research-top-links" aria-label="站内导航">
+        <a href="index.html#gallery">20 张模式卡</a>
+        <a href="index.html#repos">GitHub 20</a>
+        <a href="index.html#refs">全球参考</a>
+        <a href="demos.html">可运行线框</a>
+        <a href="index.html" class="is-primary">回到模式库</a>
+      </nav>
+    </div>
+  </header>
+  <main class="research-shell">
+    <header class="research-hero">
+      <p class="eyebrow">RESEARCH ARCHIVE · 方向 13</p>
+      <h1>把「交互模式库」<br>拆成可以检验的问题。</h1>
+      <p>这是模式库背后的完整研究工作底稿：为什么是这四个异常状态、20 个 GitHub 项目怎么打分、哪些结论来自实测、哪些仍是待验证的假设。正文与 <a href="report.md" style="color:#0066d6">report.md</a> 保持一致。</p>
+      <div class="research-meta-row">
+        <span>10 节正文</span><span>20 个 GitHub 项目</span><span>6 个本机实测</span><span>19 / 19 引用可访问</span><span>更新 2026-12-17</span>
+      </div>
+    </header>
+    <div class="research-layout">
+      <aside class="research-toc" aria-label="档案目录">
+        <p>目录</p>
+      <a href="#sec-01"><span>01</span>重写需求</a>
+      <a href="#sec-02"><span>02</span>四档年薪的 AI 用法</a>
+      <a href="#github"><span>03</span>GitHub 20 个项目</a>
+      <a href="#principles"><span>04</span>第一性原理 7 问</a>
+      <a href="#site"><span>05</span>网站与检索台</a>
+      <a href="#scale"><span>06</span>100 倍能力提升</a>
+      <a href="#risks"><span>07</span>20 项风险</a>
+      <a href="#models"><span>08</span>思维模型</a>
+      <a href="#rounds"><span>09</span>五轮迭代</a>
+      <a href="#verify"><span>10</span>价值与数据验证</a>
+      </aside>
+      <article>
+<section id="sec-01" aria-labelledby="h-sec-01">
+<h2 id="h-sec-01">01 重写需求</h2>
+<p>先回答专家四问，再把原始需求改写成可以检验的版本，最后按原需求的 ①–⑤ 给出方案。</p>
+<h3>① 顶尖专家会做、但你没要求的事</h3>
+<ol><li>每张卡先写「什么时候不要用」。GOV.UK 设计系统 35 个模式里只有 8 个写了 When not to use（t5）。买家最常犯的错，是把对的模式用在错的地方。</li><li>状态写全，不只写正常流程。AI 产品的四个异常状态（超时、拒答、可能不准确、转人工）每张卡都必填。原因：用 AI SDK 实测时，用户点停止和首字超时触发的是同一个回调（t2），界面不自己记原因，就会显示错误的提示。</li><li>每个模式配一个能点的线框，不只是静态图。本站 6 个线框按 W3C APG 的键盘规范实现，axe-core 扫描 0 违规（t1）。</li><li>只用自己画的线框，不放任何产品截图。引用公开规范时给链接和访问日期，规范原文不搬运。</li><li>把个人判断和行业规范分开标注。卡片里的「标准解法」写明依据（APG、WCAG、GOV.UK、NN/g 或本站实测），没有依据的写「经验做法」。</li><li>每张卡附一条座舱语音助手的迁移说明，这是和普通 B 端模式库拉开差距的地方，也直接服务 HMI 转型。</li></ol>
+<h3>② 应该从哪些原始一手素材入手</h3>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>素材</th><th>为什么是一手</th><th>获取方式</th></tr></thead><tbody><tr><td>你自己做过的游戏 / AI 工具交互评审记录（去掉公司信息）</td><td>真实的「这里出过错」比任何总结都有说服力</td><td>本人整理，逐条脱敏</td></tr><tr><td>W3C APG、WCAG 2.2 Understanding 文档</td><td>可访问性的权威来源，可以直接链接</td><td>w3.org 公开页面（本站已核验链接可访问）</td></tr><tr><td>GOV.UK、Carbon for AI、Google PAIR、Microsoft HAX 指南</td><td>公开、带研究背景的模式写法</td><td>官网公开页面，只引用不搬运</td></tr><tr><td>开源组件的真实行为</td><td>规范写的和组件实际做的常常不一样</td><td>本站 t2–t4 用 AI SDK、Ant Design X、TanStack Table 实测</td></tr><tr><td>买家在评审时提出的原话</td><td>决定先写哪 10 个主题</td><td>7 天验证期间本人记录</td></tr></tbody></table></div>
+<h3>③ 具体方法与专业工具</h3>
+<ul><li>方法：按场景列模式 → 每个模式填固定 6 栏（问题、标准解法、状态与异常、反例、可访问性要点、HMI 迁移）+ 检查项 → 画线框 → 关键模式做成可运行线框 → 用 axe 和键盘脚本检查 → 引用链接逐条核验。</li><li>工具：Figma 画线框；本站检索台（静态 HTML + JS，无依赖）；Playwright + axe-core 做自动检查；Notion 或 GitHub 存卡片源文件，方便持续更新。</li><li>AI 侧：辅助列出遗漏的状态、挑反例、检查用词。卡片结论由人定，每条依据由人核对链接。</li></ul>
+<h3>④ 你我之外的客观依据</h3>
+<ul><li>可复现：Vercel AI SDK 用 Mock 模型模拟 5 种情况，停止和超时都只触发 onAbort；拒答返回 finishReason=content-filter（trials/t2_out.json）。</li><li>可复现：Ant Design X 2.10 的加载气泡没有 aria-busy，页面没有 aria-live 区域；停止按钮的可见文字是英文「Stop loading」（trials/t3_out.json）。</li><li>可复现：TanStack Table 在 10 万行数据上，「全选所有行」选中的是筛选后的 8,230 行，不是 10 万行（trials/t4_out.json）。</li><li>可复现：GOV.UK 35 个模式中，写了 When not to use 的只有 8 个（trials/t5_out.json）。</li><li>已知证据（需求原文，邻近外推）：SOOdesign「品牌判断系统 / 品牌方案库」199 元，累计 6,108；设计读心术「36 个设计策略思维模型」199 元，累计 189。都是第三方榜单口径，不是交互模式库本身的成交数据。</li><li>未知：没有「AI 产品 / B 端交互模式库」的直接成交样本；买家更愿意为模板、Figma 组件还是检查清单付钱；中文市场的价格接受度。</li></ul>
+<h3>重写后的需求</h3>
+<p>产品：一套「做评审、写方案、开发前都能查」的交互模式卡片库。首批 20 张卡覆盖 AI 对话、生成等待、结果编辑、引用溯源、失败重试、权限审批、批量操作、表格筛选、空状态 9 个场景；每张卡写问题、标准解法、四个异常状态、反例、可访问性要点、HMI 迁移和检查项，配自画线框，其中 6 个可运行。买家可以勾选自家产品的情况，下载一份缺口清单。</p>
+<ul><li>通过标准：20 张卡 6 栏全部填写；每张卡至少 1 条可点开的公开依据；6 个可运行线框 axe 0 违规、APG 键盘检查全部通过；引用链接 100% 可访问。</li><li>不做：不收集、不放产品截图；不写任何公司内部规范；不把个人经验写成「行业标准」。</li><li>和 HMI 主线的关系：卡片里的状态清单（超时、拒答、转人工）就是座舱语音助手要设计的状态，可以直接改写成作品集案例。</li></ul>
+<h3>① 细分受众与付费触发点</h3>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>买家</th><th>什么时候查</th><th>目前的替代方案</th><th>付费触发点</th></tr></thead><tbody><tr><td>AI 产品经理</td><td>写 PRD、和设计对齐 AI 功能时</td><td>看竞品截图、翻零散文章</td><td>一张卡就把正常和异常状态列全，直接贴进 PRD 当验收项</td></tr><tr><td>B 端设计师</td><td>设计评审前、被问「这个异常怎么处理」时</td><td>翻 Ant Design 文档、自己总结</td><td>有反例和检查项，评审时能讲清楚「为什么这么做」</td></tr><tr><td>独立开发者</td><td>开发前、做后台和 AI 功能时</td><td>照搬模板，异常状态靠临时补</td><td>缺口清单告诉他还缺哪些状态，每项附实现要点</td></tr></tbody></table></div>
+<h3>② 库结构与首批 10 个主题</h3>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>字段</th><th>写什么</th><th>例子（流式回答与停止生成）</th></tr></thead><tbody><tr><td>适用场景</td><td>什么时候用、什么时候不要用</td><td>回答超过 2 秒时用；一两个字的短答不用流式</td></tr><tr><td>交互流程</td><td>正常路径的 3–6 步</td><td>发送 → 首字 → 逐段输出 → 完成 / 停止</td></tr><tr><td>状态清单</td><td>超时、拒答、可能不准确、转人工四种必填</td><td>首字超时要和用户停止区分（t2）</td></tr><tr><td>常见错误（反例）</td><td>真实会犯的错，不点名产品</td><td>停止后清空已生成内容</td></tr><tr><td>检查项</td><td>评审时逐条打勾</td><td>停止后保留已生成内容并可继续</td></tr><tr><td>依据</td><td>公开规范链接或本站实测编号</td><td>WCAG 4.1.3 状态消息；AI SDK 停止流文档</td></tr></tbody></table></div>
+<p>首批 10 个主题（检索台里标为 MVP）：流式回答与停止生成、分阶段等待提示、行内引用与来源面板、置信度与可能不准确提示、生成失败与重试、拒答与改写建议、AI 执行操作前的人工确认、批量选择与范围说明、筛选条件与结果计数、无结果空状态。</p>
+<h3>③ 定价阶梯（假设，建议值）</h3>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>档位</th><th>内容</th><th>价格（建议值）</th><th>更新</th><th>售后边界</th></tr></thead><tbody><tr><td>免费样章</td><td>3 张卡 + 目录 + 缺口清单工具</td><td>0</td><td>—</td><td>不答疑</td></tr><tr><td>基础库</td><td>20 张卡（Markdown + Figma 线框）+ 6 个可运行线框源码</td><td>99 元</td><td>买断，3 个月内修正错误</td><td>只答「卡片内容哪里看不懂」，不帮改设计稿</td></tr><tr><td>持续更新库</td><td>基础库 + 每月新增 4 张卡 + 季度复查引用链接</td><td>199 元 / 年</td><td>每月 1 次</td><td>不做一对一评审；不承诺覆盖某个具体产品</td></tr></tbody></table></div>
+<blockquote><p>定价参考了需求原文里 199 元的邻近样本，但那是品牌方案库和思维模型合集，不是交互模式库。价格需要 7 天验证后再定。</p></blockquote>
+<h3>④ 7 天验证</h3>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>天</th><th>动作</th><th>记录</th></tr></thead><tbody><tr><td>D1</td><td>定 3 张样章：流式回答与停止、AI 执行前人工确认、批量选择范围</td><td>3 张卡的完成度</td></tr><tr><td>D2</td><td>整理目录（20 张卡标题 + 场景），检索台上线</td><td>页面可访问</td></tr><tr><td>D3</td><td>本人选择平台发布样章 1（发布由本人操作）</td><td>收藏、评论原话</td></tr><tr><td>D4</td><td>发布样章 2 + 目录</td><td>「想要完整版」类评论数</td></tr><tr><td>D5</td><td>发布样章 3 + 缺口清单工具链接</td><td>工具链接点击（如平台可见）</td></tr><tr><td>D6</td><td>整理评论里被问到的模式，补进目录</td><td>新增主题数</td></tr><tr><td>D7</td><td>对照成功线 / 止损线复盘</td><td>决定继续或停止</td></tr></tbody></table></div>
+<ul><li>成功线（建议值）：3 篇样章合计收藏 ≥150，或有 ≥5 条「想要完整版 / 怎么买」的公开评论或私信。</li><li>止损线（建议值）：合计收藏 &lt;30 且 0 条购买意向，停止扩充，20 张卡留作 HMI 作品集素材。</li><li>数据来源：平台后台由本人查看并填写，本站不抓取、不代发。</li></ul>
+<h3>⑤ 标题、样章结构与风险</h3>
+<ol><li>AI 产品最容易漏的 4 个状态：超时、拒答、可能不准确、转人工</li><li>B 端表格「全选」到底选了多少条？一张卡讲清楚</li><li>做 AI 功能前先对一遍：20 个交互模式检查清单</li></ol>
+<p>样章结构：一句话问题 → 自画线框 → 标准解法 3–5 步 → 四个异常状态 → 一个反例 → 可访问性要点 → 座舱语音助手怎么改 → 检查项 → 依据链接。</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>风险</th><th>做法</th></tr></thead><tbody><tr><td>产品截图版权</td><td>不使用任何产品截图，全部自画线框；需要说明某产品做法时只用文字描述，不点名批评</td></tr><tr><td>引用规范的署名</td><td>只链接、短引用，写明来源和访问日期；不整段翻译搬运</td></tr><tr><td>泄露公司内部规范</td><td>不写任何在职 / 前公司的内部文档、截图、数据；案例只用虚构数据</td></tr><tr><td>个人判断写成行业标准</td><td>卡片里区分「规范依据」「本站实测」「经验做法」三种标注</td></tr><tr><td>规范更新导致过时</td><td>持续更新库每季度复查一次链接和规范版本</td></tr></tbody></table></div>
+</section>
+<section id="sec-02" aria-labelledby="h-sec-02">
+<h2 id="h-sec-02">02 四档年薪的 AI 用法</h2>
+<p>区别不在会不会让 AI 列模式，而在谁定义「这个模式在什么时候是错的」，以及谁能把它变成团队的验收标准。</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>层级</th><th>AI 角色</th><th>人做什么</th><th>方向 13 的具体工作流</th><th>别人抄不走的部分</th></tr></thead><tbody><tr><td>30–80w</td><td>帮忙找参考</td><td>让 AI 列「AI 对话的最佳实践」，复制到文档</td><td>每次重新问，结论来源不清，异常状态常常漏掉</td><td>手快</td></tr><tr><td>100–300w</td><td>模式库流水线</td><td>定卡片字段、状态必填项、检查项写法</td><td>场景清单 → AI 补遗漏状态 → 人写反例 → 线框 → axe + 键盘脚本 → 引用链接核验</td><td>卡片模板 + 检查脚本</td></tr><tr><td>500w–千万</td><td>标准制定者</td><td>定义「一个 AI 功能可以上线」要过哪些检查</td><td>把 20 张卡的检查项变成 PRD 模板和评审清单，让 AI 扮演挑刺的评审，逐条追问</td><td>清单被团队采用</td></tr><tr><td>上亿</td><td>决策沙盘</td><td>决定卖内容、卖工具还是做设计系统服务</td><td>推演：模式库 / 检查插件 / 企业 AI 交互规范咨询，各自的售后成本和被 AI 替代的风险</td><td>路线判断</td></tr></tbody></table></div>
+<h3>现在就能跑的工作流（个人、零额外资源）</h3>
+<ol><li>先写检查项，再写解法：每张卡先列 3–5 条能打勾的检查项。</li><li>让模型扮演评审，逐张卡问「超时怎么办、用户不信怎么办、要转人工怎么办」，答不上来就补。</li><li>关键模式做成可运行线框，跑 trials/t1（axe + 键盘）。</li><li>每周跑一次引用链接核验（本站首次核验时就发现 1 条 404，见第 09 节）。</li></ol>
+<blockquote><p>对 HMI 转型的直接迁移：座舱语音助手的超时、听不清、拒绝执行、转人工，就是这里的四个异常状态。作品集里可以讲：我怎么为一个 AI 功能列全状态，并给出驾驶中的降级规则。</p></blockquote>
+</section>
+<section id="github" aria-labelledby="h-github">
+<h2 id="h-github">03 GitHub 20 个项目：统一样题与排名</h2>
+<p>检索时间 2026-12-17 06:03 前（上海时间；samples/raw-info.json 写入于 06:02:58）。每个项目都用 listCommits 取到默认分支最新 commit。</p>
+<h3>统一样题</h3>
+<p>输入：一个 AI 报销助手的需求（对话问制度、AI 代填工单、批量审批、按部门筛选）。处理：按 9 个场景列出要用的模式 → 每个模式填问题、标准解法、四个异常状态、反例、可访问性要点、HMI 迁移、检查项 → 关键模式做成可运行线框 → axe + 键盘脚本检查 → 引用链接核验。用 20 个项目各自的机制去完成其中一段，看它们能借给这条流程什么。</p>
+<p><strong>交付物</strong></p>
+<ul><li>20 张模式卡（9 个场景，MVP 10 张）</li><li>6 个可运行线框（demos.html）</li><li>自家产品模式缺口清单（Markdown / CSV 下载）</li><li>检查脚本 t1 与引用核验结果</li></ul>
+<p><strong>通过标准</strong></p>
+<ol><li>每张卡 6 栏 + 检查项全部填写，四个异常状态无空项</li><li>可运行线框 axe 0 违规，APG 键盘与行为检查 17/17</li><li>引用链接全部可访问（当前 19/19）</li><li>不含任何产品截图与公司内部信息</li></ol>
+<p>候选 26 个，排除：microsoft/HAXPlaybook（仓库已归档（最近提交 2021-05）；HAX 指南本身作为规范链接引用）；langchain-ai/agent-chat-ui（仓库已归档（archived=true））；elastic/eui（与 Ant Design、Carbon 定位重叠，许可证 NOASSERTION）；arco-design/arco-design（与 Ant Design 定位重叠）；Tencent/tdesign-vue-next（Vue 实现，与已收录的中文 B 端组件重叠）；microsoft/fluentui（与 Carbon、Primer 定位重叠）。实纳 20 个。</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th class="nw">#</th><th>项目</th><th class="nw">commit</th><th class="nw">日期</th><th class="nw">★</th><th>许可</th><th>适配/协同/追踪/维护</th><th class="nw">总分</th><th class="nw">状态</th></tr></thead><tbody><tr><td class="nw">1</td><td>ant-design/x</td><td class="nw">45176a3</td><td class="nw">2026-12-15</td><td class="nw">4880</td><td>MIT</td><td>37/26/14/9</td><td class="nw">86</td><td class="nw">实测通过</td></tr><tr><td class="nw">2</td><td>vercel/ai</td><td class="nw">c4028a8</td><td class="nw">2026-12-17</td><td class="nw">28595</td><td>NOASSERTION（npm 包声明 Apache-2.0）</td><td>34/27/16/7</td><td class="nw">84</td><td class="nw">实测通过</td></tr><tr><td class="nw">3</td><td>w3c/aria-practices</td><td class="nw">cd214bd</td><td class="nw">2026-12-17</td><td class="nw">1374</td><td>NOASSERTION（W3C 文档许可，见仓库 LICENSE）</td><td>33/23/17/7</td><td class="nw">80</td><td class="nw">实测通过</td></tr><tr><td class="nw">4</td><td>dequelabs/axe-core</td><td class="nw">2c38c3e</td><td class="nw">2026-12-15</td><td class="nw">8031</td><td>MPL-2.0</td><td>28/24/18/7</td><td class="nw">77</td><td class="nw">实测通过</td></tr><tr><td class="nw">5</td><td>assistant-ui/assistant-ui</td><td class="nw">7cd3559</td><td class="nw">2026-12-16</td><td class="nw">13660</td><td>MIT</td><td>31/24/12/9</td><td class="nw">76</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">6</td><td>alphagov/govuk-design-system</td><td class="nw">0b37362</td><td class="nw">2026-12-17</td><td class="nw">700</td><td>MIT</td><td>33/20/14/9</td><td class="nw">76</td><td class="nw">实测通过</td></tr><tr><td class="nw">7</td><td>TanStack/table</td><td class="nw">9fd5282</td><td class="nw">2026-12-08</td><td class="nw">28729</td><td>MIT</td><td>30/22/14/9</td><td class="nw">75</td><td class="nw">实测通过</td></tr><tr><td class="nw">8</td><td>CopilotKit/CopilotKit</td><td class="nw">bbc3702</td><td class="nw">2026-12-16</td><td class="nw">39304</td><td>MIT</td><td>28/24/12/9</td><td class="nw">73</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">9</td><td>carbon-design-system/carbon</td><td class="nw">7f39a00</td><td class="nw">2026-12-17</td><td class="nw">9702</td><td>Apache-2.0</td><td>30/20/12/9</td><td class="nw">71</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">10</td><td>ant-design/ant-design</td><td class="nw">a86ff32</td><td class="nw">2026-12-16</td><td class="nw">100615</td><td>MIT</td><td>27/20/12/9</td><td class="nw">68</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">11</td><td>ant-design/pro-components</td><td class="nw">9e75c60</td><td class="nw">2026-12-16</td><td class="nw">4869</td><td>MIT</td><td>28/20/11/9</td><td class="nw">68</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">12</td><td>marmelab/react-admin</td><td class="nw">179c38f</td><td class="nw">2026-12-15</td><td class="nw">27030</td><td>MIT</td><td>26/20/11/9</td><td class="nw">66</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">13</td><td>open-webui/open-webui</td><td class="nw">f8e9e6c</td><td class="nw">2026-12-08</td><td class="nw">161265</td><td>NOASSERTION（自定义许可，含品牌保留条款）</td><td>26/22/12/5</td><td class="nw">65</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">14</td><td>refinedev/refine</td><td class="nw">2352eb5</td><td class="nw">2026-09-10</td><td class="nw">36143</td><td>MIT</td><td>26/20/11/8</td><td class="nw">65</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">15</td><td>lobehub/lobehub</td><td class="nw">e98bafd</td><td class="nw">2026-12-17</td><td class="nw">86725</td><td>NOASSERTION（自定义许可）</td><td>25/22/12/5</td><td class="nw">64</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">16</td><td>vercel/chatbot</td><td class="nw">a8989b5</td><td class="nw">2026-11-04</td><td class="nw">21117</td><td>NOASSERTION（见仓库 LICENSE）</td><td>25/22/10/7</td><td class="nw">64</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">17</td><td>primer/react</td><td class="nw">3a87b76</td><td class="nw">2026-12-16</td><td class="nw">3957</td><td>MIT</td><td>24/18/10/9</td><td class="nw">61</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">18</td><td>DouyinFE/semi-design</td><td class="nw">7db3052</td><td class="nw">2026-11-24</td><td class="nw">10840</td><td>NOASSERTION（见仓库 LICENSE）</td><td>25/18/10/7</td><td class="nw">60</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">19</td><td>ag-grid/ag-grid</td><td class="nw">8ea5066</td><td class="nw">2026-12-17</td><td class="nw">15719</td><td>NOASSERTION（社区版 MIT，企业版商业许可）</td><td>22/16/10/6</td><td class="nw">54</td><td class="nw">源码或文档可见</td></tr><tr><td class="nw">20</td><td>shadcn-ui/ui</td><td class="nw">a934a52</td><td class="nw">2026-12-17</td><td class="nw">130793</td><td>MIT</td><td>20/16/8/9</td><td class="nw">53</td><td class="nw">源码或文档可见</td></tr></tbody></table></div>
+<h3>Top 3 试跑（另补测 2 个）</h3>
+<ul><li>ant-design/x 2.10.0：组件可渲染，onCancel 1 次；加载气泡无 aria-busy，aria-live 区域 0，停止按钮文字英文；axe color-contrast 3 处</li><li>vercel/ai 7.1.9：5 种情况；停止与首字超时都只触发 onAbort；出错 finishReason=error；拒答 finishReason=content-filter</li><li>APG + axe-core 4.14.1：6 个自制线框，键盘与行为 17/17，axe {'initial': 0, 'dialog-open': 0, 'batch-selected': 0, 'empty': 0, 'negative-control': 1}</li><li>TanStack table-core 8.21.3：10 万行筛选 157.7 ms，全选所有行 = 筛选结果 8230</li><li>GOV.UK：35 个模式，When not to use 仅 8</li></ul>
+<h4>#01 ant-design/x</h4>
+<ul><li>核心机制：面向 AI 界面的 React 组件：Bubble（加载 / 打字 / 状态）、Sender（发送与停止）、ThoughtChain、Sources、Think</li><li>可借用：状态枚举（local / loading / updating / success / error / abort）可以直接作为本库「生成状态」字段的参照</li><li>位置：输入：Sender（停止按钮） / 生成：Bubble loading、typing / 结果：Sources、ThoughtChain / 异常：status=error、abort</li><li>证据：t3：在 Chrome 渲染 7 类组件，点击停止按钮 onCancel 触发；发现页面 aria-live 区域为 0、加载气泡无 aria-busy、error / abort 状态在 DOM 上没有可见标记，axe 报 1 类对比度问题（3 处）</li><li>图：diagrams/repo-01.svg</li><li>试跑：<code>cd trials &amp;&amp; npm i &amp;&amp; node t3_antx_states.mjs</code></li></ul>
+<h4>#02 vercel/ai</h4>
+<ul><li>核心机制：TypeScript AI SDK：streamText 流式输出、abortSignal 中止、onAbort / onError / onFinish 回调、finishReason</li><li>可借用：把「停止、超时、中途出错、拒答」拆成不同回调，界面据此显示不同状态</li><li>位置：输入：prompt / 生成：textStream 逐段 / 结果：finishReason、usage / 异常：onAbort、onError</li><li>证据：t2：用官方 Mock 模型模拟 5 种情况。正常首字 366 ms；停止后保留 14/44 字；首字超时与用户停止都只触发 onAbort，无法区分；中途出错保留 12 字且 finishReason=error；拒答 finishReason=content-filter</li><li>图：diagrams/repo-02.svg</li><li>试跑：<code>cd trials &amp;&amp; node t2_ai_sdk_states.mjs</code></li></ul>
+<h4>#03 w3c/aria-practices</h4>
+<ul><li>核心机制：WAI-ARIA 编写实践指南（APG）：对话框、警告、展开收起、复选框、网格等模式的角色、状态与键盘交互</li><li>可借用：每张模式卡的「可访问性要点」都对应一个 APG 模式；本站可运行线框按 APG 的键盘规范逐条测试</li><li>位置：输入：键盘交互表 / 生成：— / 结果：角色与属性 / 异常：焦点管理</li><li>证据：t1：按 APG Dialog 规范测试审批确认弹窗：打开后焦点进入、Tab 循环不出框、Esc 关闭、焦点回到触发按钮，4/4 通过</li><li>图：diagrams/repo-03.svg</li><li>试跑：<code>cd trials &amp;&amp; node t1_a11y_demos.mjs</code></li></ul>
+<h4>#04 dequelabs/axe-core</h4>
+<ul><li>核心机制：自动化可访问性检测引擎，按 WCAG 规则扫描 DOM</li><li>可借用：把每个模式的可运行线框都过一遍 axe，作为「检查项」的自动部分</li><li>位置：输入：DOM / 生成：— / 结果：违规列表 / 异常：误报需人工复核</li><li>证据：t1：扫描 6 个可运行线框，修复后 0 违规；反向对照（故意放一个无名称按钮）被检出。t3 用它扫 ant-design/x 样例，查出对比度问题</li><li>图：diagrams/repo-04.svg</li><li>试跑：<code>cd trials &amp;&amp; node t1_a11y_demos.mjs</code></li></ul>
+<h4>#05 assistant-ui/assistant-ui</h4>
+<ul><li>核心机制：React AI 聊天组件库：线程、消息、分支、编辑重发、附件</li><li>可借用：消息分支（编辑后生成新分支）对应「多版本对比与回退」</li><li>位置：输入：Composer / 生成：流式消息 / 结果：分支切换 / 异常：重试</li><li>证据：源码与文档可见；未运行</li><li>图：diagrams/repo-05.svg</li><li>试跑：<code>npx assistant-ui create</code></li></ul>
+<h4>#06 alphagov/govuk-design-system</h4>
+<ul><li>核心机制：英国政府设计系统：每个模式固定写 When to use / When not to use / How it works / Research</li><li>可借用：本库卡片字段的结构来源之一；本库把「反例」设为必填</li><li>位置：输入：模式文档 / 生成：— / 结果：固定小节 / 异常：—</li><li>证据：t5：浅克隆统计 35 个模式文档：29 个写了 When to use 和 How it works，21 个有 Research，只有 8 个写了 When not to use，四节齐全的 6 个</li><li>图：diagrams/repo-06.svg</li><li>试跑：<code>cd trials &amp;&amp; python3 t5_govuk_structure.py</code></li></ul>
+<h4>#07 TanStack/table</h4>
+<ul><li>核心机制：无界面的表格逻辑库：筛选、排序、分页、行选择</li><li>可借用：「全选」的范围问题：toggleAllRowsSelected 选中的是筛选结果，界面要说清楚</li><li>位置：输入：列定义与数据 / 生成：— / 结果：行模型 / 异常：—</li><li>证据：t4（table-core 8.21.3）：10 万行筛选 158 ms、排序 46 ms；本页全选 20 条，全选所有行选中 8,230 条筛选结果（不是 10 万）</li><li>图：diagrams/repo-07.svg</li><li>试跑：<code>cd trials &amp;&amp; npm i @tanstack/table-core@8 &amp;&amp; node t4_tanstack_table.mjs</code></li></ul>
+<h4>#08 CopilotKit/CopilotKit</h4>
+<ul><li>核心机制：把 AI 代理嵌进应用：生成式 UI、人工确认（human-in-the-loop）</li><li>可借用：AI 执行写操作前的确认卡，对应「AI 执行操作前的人工确认」</li><li>位置：输入：应用状态 / 生成：代理动作 / 结果：生成式 UI / 异常：人工确认</li><li>证据：源码与文档可见；未运行</li><li>图：diagrams/repo-08.svg</li><li>试跑：<code>git clone --depth 1 https://github.com/CopilotKit/CopilotKit</code></li></ul>
+<h4>#09 carbon-design-system/carbon</h4>
+<ul><li>核心机制：IBM 设计系统，含 Carbon for AI（AI 标识、可解释性）指南</li><li>可借用：AI 生成内容的标识方式，对应「不确定性与可能不准确提示」</li><li>位置：输入：— / 生成：AI 标识 / 结果：可解释性面板 / 异常：—</li><li>证据：文档可见（carbondesignsystem.com）；未运行</li><li>图：diagrams/repo-09.svg</li><li>试跑：<code>npm i @carbon/react</code></li></ul>
+<h4>#10 ant-design/ant-design</h4>
+<ul><li>核心机制：企业级 React 组件库与设计语言</li><li>可借用：Empty、Table、Result 等基础组件的状态写法</li><li>位置：输入：表单 / 生成：— / 结果：Table、Result / 异常：Empty</li><li>证据：源码与文档可见；t3 间接使用（antd 6.7.4）</li><li>图：diagrams/repo-10.svg</li><li>试跑：<code>npm i antd</code></li></ul>
+<h4>#11 ant-design/pro-components</h4>
+<ul><li>核心机制：B 端重型组件：ProTable（查询表单 + 表格 + 批量操作栏）、ProForm</li><li>可借用：筛选、批量操作栏的组合方式，对应表格筛选与批量操作两类模式</li><li>位置：输入：查询表单 / 生成：— / 结果：表格与批量栏 / 异常：请求失败</li><li>证据：源码与文档可见；未运行</li><li>图：diagrams/repo-11.svg</li><li>试跑：<code>npm i @ant-design/pro-components</code></li></ul>
+<h4>#12 marmelab/react-admin</h4>
+<ul><li>核心机制：后台单页应用框架：列表、筛选、批量操作、撤销（undoable）</li><li>可借用：批量操作后的限时撤销，对应「批量执行进度、部分失败与撤销」</li><li>位置：输入：数据源 / 生成：— / 结果：列表与批量栏 / 异常：乐观更新与撤销</li><li>证据：源码与文档可见；未运行</li><li>图：diagrams/repo-12.svg</li><li>试跑：<code>npm create react-admin@latest</code></li></ul>
+<h4>#13 open-webui/open-webui</h4>
+<ul><li>核心机制：自部署 AI 聊天界面：多模型、知识库、引用</li><li>可借用：知识库与引用的完整产品形态参考</li><li>位置：输入：聊天 / 生成：流式 / 结果：引用 / 异常：模型不可用</li><li>证据：源码可见；许可为自定义条款，维护分扣分；未运行</li><li>图：diagrams/repo-13.svg</li><li>试跑：<code>docker run -d -p 3000:8080 ghcr.io/open-webui/open-webui:main</code></li></ul>
+<h4>#14 refinedev/refine</h4>
+<ul><li>核心机制：内部工具 / 后台框架：数据、权限、审计</li><li>可借用：权限控制（accessControlProvider）对应「无权限提示」</li><li>位置：输入：资源定义 / 生成：— / 结果：CRUD 页面 / 异常：权限拒绝</li><li>证据：源码与文档可见；最近提交 2026-09；未运行</li><li>图：diagrams/repo-14.svg</li><li>试跑：<code>npm create refine-app@latest</code></li></ul>
+<h4>#15 lobehub/lobehub</h4>
+<ul><li>核心机制：AI 代理与聊天应用：助手市场、插件、多模态</li><li>可借用：插件调用的确认与结果展示</li><li>位置：输入：聊天 / 生成：插件调用 / 结果：卡片 / 异常：插件失败</li><li>证据：源码可见；自定义许可；未运行</li><li>图：diagrams/repo-15.svg</li><li>试跑：<code>git clone --depth 1 https://github.com/lobehub/lobehub</code></li></ul>
+<h4>#16 vercel/chatbot</h4>
+<ul><li>核心机制：基于 AI SDK 的聊天应用模板：流式、工具调用、文档编辑</li><li>可借用：AI SDK 状态在完整产品里的落地方式</li><li>位置：输入：聊天 / 生成：streamText / 结果：artifact 编辑 / 异常：错误提示</li><li>证据：源码可见；未运行</li><li>图：diagrams/repo-16.svg</li><li>试跑：<code>git clone --depth 1 https://github.com/vercel/chatbot</code></li></ul>
+<h4>#17 primer/react</h4>
+<ul><li>核心机制：GitHub Primer 设计系统的 React 实现，文档里有加载、保存等 UI 模式</li><li>可借用：模式文档的写法参考</li><li>位置：输入：— / 生成：— / 结果：组件 / 异常：—</li><li>证据：源码可见；未运行</li><li>图：diagrams/repo-17.svg</li><li>试跑：<code>npm i @primer/react</code></li></ul>
+<h4>#18 DouyinFE/semi-design</h4>
+<ul><li>核心机制：抖音前端的设计系统，含 AI 相关组件</li><li>可借用：中文 B 端组件参考</li><li>位置：输入：— / 生成：— / 结果：组件 / 异常：—</li><li>证据：源码可见；未运行</li><li>图：diagrams/repo-18.svg</li><li>试跑：<code>npm i @douyinfe/semi-ui</code></li></ul>
+<h4>#19 ag-grid/ag-grid</h4>
+<ul><li>核心机制：企业级数据表格：大数据量、筛选、分组</li><li>可借用：大表格的筛选面板形态</li><li>位置：输入：— / 生成：— / 结果：表格 / 异常：—</li><li>证据：源码可见；企业版商业许可，维护分扣分；未运行</li><li>图：diagrams/repo-19.svg</li><li>试跑：<code>npm i ag-grid-community</code></li></ul>
+<h4>#20 shadcn-ui/ui</h4>
+<ul><li>核心机制：复制即用的组件集合（基于 Radix）</li><li>可借用：可运行线框可以用它快速搭，但本库不依赖</li><li>位置：输入：— / 生成：— / 结果：组件源码 / 异常：—</li><li>证据：源码可见；未运行</li><li>图：diagrams/repo-20.svg</li><li>试跑：<code>npx shadcn@latest init</code></li></ul>
+<p>最值得移植：GOV.UK 的固定小节模式文档结构，本库改为 6 栏必填，反例和四个异常状态不能留空。三分支总图：diagrams/branch-flows.svg。</p>
+</section>
+<section id="principles" aria-labelledby="h-principles">
+<h2 id="h-principles">04 第一性原理 7 问</h2>
+<p>问题：Ant Design、Material 这些设计系统都免费，AI 也能马上列出「最佳实践」，为什么还会有人为一个交互模式库付钱？</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>问题</th><th>回答</th></tr></thead><tbody><tr><td>1 惯例与真相</td><td>照搬惯例：模式库就是组件截图合集。只是历史习惯：模式要按组件分类。客观约束：买家要在评审、写方案、开发前这三个时刻快速确认「状态有没有漏」，所以按场景分、按状态写，比按组件分更好用。</td></tr><tr><td>2 基础单元与成本</td><td>基础单元＝一张卡（问题 + 解法 + 4 个异常状态 + 反例 + 可访问性 + HMI 迁移 + 检查项）。写一张卡约 1.5–2 小时（推断，待计时）；机器成本几乎为零。成本在：找依据、写反例、画线框。</td></tr><tr><td>3 需求是谁的</td><td>是要为 AI 功能写 PRD 或做评审、但没有成熟规范的产品经理和设计师。原始问题仍然存在：AI 功能的异常状态没人系统整理过（GOV.UK 这样成熟的系统也只有 8/35 写了何时不要用，t5）。可以删：组件代码、视觉稿、动效。先删，再把 20 张卡写准。</td></tr><tr><td>4 规模极大时</td><td>卡片数量到 200 张时，问题在一致性和过时：规范版本更新、组件行为变化。从零重做：卡片存成结构化数据（本站 patterns-data.js），检查项和引用链接都能脚本化核验。</td></tr><tr><td>5 抄不走的部分</td><td>单张卡一小时就能被仿，AI 也能写出类似的文字。留得住的是：实测记录（t1–t5）、可运行线框、引用核验流程、HMI 迁移说明，以及持续更新的节奏。</td></tr><tr><td>6 赚钱还是创造价值</td><td>目标是让买家在评审前 10 分钟查出自家产品缺哪些状态。最坏结果：7 天没有购买意向，损失约 10 小时；20 张卡留作 HMI 作品集里「AI 交互状态设计」的素材，可以接受。不愿面对的坏消息：没有直接成交样本，免费替代品很多。</td></tr><tr><td>7 结论与行动</td><td>结论：值得用 7 天低成本验证，卖点放在「状态写全、有反例、可检查、有座舱迁移」，不放在数量。行动：① 本人确认 3 条标题和定价；② 本人决定是否发布及平台；③ 记录 7 天收藏与购买意向；④ 有人问团队授权，再考虑 Figma 组件版。</td></tr></tbody></table></div>
+</section>
+<section id="site" aria-labelledby="h-site">
+<h2 id="h-site">05 网站与检索台</h2>
+<p>模式检索与对照台：20 张卡，9 个场景 + MVP 10 筛选，关键词检索；卡片翻面；两张对照；每张标注 已具备 / 缺失 / 不适用，下载缺口清单（Markdown / CSV）。6 个可运行线框：demos.html。</p>
+<h3>卡片目录</h3>
+<ul><li>[AI 对话] 流式回答与停止生成（MVP）</li><li>[AI 对话] 多轮追问与上下文范围</li><li>[生成等待] 分阶段进度（步骤可见）（MVP）</li><li>[生成等待] 长任务后台运行与完成通知</li><li>[结果编辑] 局部改写与差异对比</li><li>[结果编辑] 多版本对比与回退</li><li>[引用溯源] 行内引用角标与来源面板（MVP）</li><li>[引用溯源] 不确定性与可能不准确提示（MVP）</li><li>[失败重试] 出错保留内容与重试 / 继续（MVP）</li><li>[失败重试] 拒答说明与替代路径（MVP）</li><li>[权限审批] AI 执行操作前的人工确认（MVP）</li><li>[权限审批] 审批流状态与驳回理由</li><li>[权限审批] 无权限提示与申请权限</li><li>[批量操作] 批量选择与范围说明（MVP）</li><li>[批量操作] 批量执行进度、部分失败与撤销</li><li>[表格筛选] 筛选条件可见、可清除、可分享（MVP）</li><li>[表格筛选] 保存视图与列设置</li><li>[空状态] 首次使用的空状态与示例提问</li><li>[空状态] 筛选或搜索无结果（MVP）</li><li>[空状态] 知识库为空或数据源未接入</li></ul>
+</section>
+<section id="scale" aria-labelledby="h-scale">
+<h2 id="h-scale">06 100 倍能力提升分析（未改代码）</h2>
+<p>对象：从「要做一个 AI 功能」到「状态和检查项都写全」的链路。目标能力：同样时间里能交付的合格模式卡数量。</p>
+<h3>真实运行数据（本机）</h3>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>环节</th><th>实测 / 估算</th><th>来源</th></tr></thead><tbody><tr><td>6 个可运行线框 axe 扫描 + 17 项键盘与行为检查</td><td>约 10 秒跑完，17/17 通过</td><td>trials/t1_out.json（实测）</td></tr><tr><td>AI SDK 5 种状态模拟</td><td>5 个场景合计约 3.5 秒</td><td>trials/t2_out.json（实测）</td></tr><tr><td>Ant Design X 组件渲染 + axe</td><td>esbuild 打包 432 ms，渲染与扫描数秒</td><td>trials/t3_out.json（实测）</td></tr><tr><td>TanStack Table 10 万行筛选 / 排序</td><td>158 ms / 46 ms</td><td>trials/t4_out.json（实测）</td></tr><tr><td>19 条引用链接核验</td><td>一次请求全部完成，1 条 404</td><td>samples/ref-check.json（实测）</td></tr><tr><td>人工写一张卡（找依据 + 反例 + 线框）</td><td>约 1.5–2 小时 / 张</td><td>推断，待计时验证</td></tr></tbody></table></div>
+<p>结论：检查不是瓶颈，瓶颈在找依据、写反例和画线框。</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>方案</th><th>第一性依据</th><th>预计收益</th><th>验证方法</th></tr></thead><tbody><tr><td>A 卡片结构化（数据 + 模板）</td><td>字段固定，渲染可以自动</td><td>排版与导出每张 20 min → 0</td><td>patterns-data.js 生成页面与清单</td></tr><tr><td>B 状态清单由 AI 先补齐、人审</td><td>AI 擅长列举，不擅长判断</td><td>每张列状态 30 min → 10 min（推断）</td><td>连续写 5 张计时</td></tr><tr><td>C 可运行线框模板化</td><td>交互骨架重复（列表、对话框、表格）</td><td>每个线框 2 h → 30 min（推断）</td><td>复用 demos.js 写下一个</td></tr><tr><td>D 检查全自动（axe + 键盘 + 链接）</td><td>人工逐条点最费时</td><td>每次复查 1 h → 1 min</td><td>t1 + ref-check 每次更新后跑</td></tr></tbody></table></div>
+<p>按每张卡总耗时估算：从约 2 小时降到约 40 分钟（≈3×）。100 倍只在「检查」和「导出」两段成立；判断和反例仍要人来写（推断，需计时验证）。</p>
+<blockquote><p>没有改动任何代码；以上方案待本人确认后再实施。</p></blockquote>
+</section>
+<section id="risks" aria-labelledby="h-risks">
+<h2 id="h-risks">07 20 项风险</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th class="nw">#</th><th>风险</th><th>做法</th><th>检测信号</th></tr></thead><tbody><tr><td class="nw">1</td><td>信息过载型分析瘫痪</td><td>只看 20 个仓库，实测 5 个，不再扩</td><td>调研超过 30 min / 天就停</td></tr><tr><td class="nw">2</td><td>完美主义作品集陷阱</td><td>先发 3 张样章，不等 20 张全写完</td><td>D3 必须发出第 1 张</td></tr><tr><td class="nw">3</td><td>城市选择过度优化</td><td>模式库线上卖，和在哪个城市找 HMI 工作无关</td><td>—</td></tr><tr><td class="nw">4</td><td>薪酬锚定过高</td><td>副业收入按 0 计，不影响 HMI 求职的薪资判断</td><td>月度复盘</td></tr><tr><td class="nw">5</td><td>沉没成本绑定游戏经验</td><td>游戏里的状态反馈经验只作为反例来源，不硬塞进卡片</td><td>卡片里游戏案例 ≤2 处</td></tr><tr><td class="nw">6</td><td>全有或全无</td><td>止损后 20 张卡转作作品集素材，不算失败</td><td>D7 按止损线决定</td></tr><tr><td class="nw">7</td><td>工具跳跃症</td><td>只用 Figma + 静态网页，不换建站工具</td><td>本周新工具数 = 0</td></tr><tr><td class="nw">8</td><td>确认偏误</td><td>主动找反例：每张卡必须写「不要用」的情况</td><td>反例栏空着就不发布</td></tr><tr><td class="nw">9</td><td>并行项目分散</td><td>方向 13 只占每天 1 小时，HMI 作品集优先</td><td>日历记录</td></tr><tr><td class="nw">10</td><td>外部验证依赖</td><td>以收藏和购买意向为准，不以点赞为准</td><td>按成功线记录</td></tr><tr><td class="nw">11</td><td>年龄焦虑放大</td><td>把「AI 交互状态设计」作为转型的具体能力证据，而不是焦虑来源</td><td>每周写一条进展</td></tr><tr><td class="nw">12</td><td>低估量产与组织经验</td><td>B 端和座舱都看重规范落地，卡片里写清检查项和验收方式</td><td>每张卡检查项 ≥3</td></tr><tr><td class="nw">13</td><td>FOMO</td><td>不追每个新 AI 产品的交互，只收录有公开依据的模式</td><td>新增卡必须有依据链接</td></tr><tr><td class="nw">14</td><td>短期可量化 vs 长期积累</td><td>样章的收藏是短期指标；卡片库和检查脚本是长期资产</td><td>两类分开记</td></tr><tr><td class="nw">15</td><td>自我叙事固化</td><td>不只讲「我是游戏设计师」，用卡片证明 AI 与 B 端交互能力</td><td>作品集里有 2 张卡改写成案例</td></tr><tr><td class="nw">16</td><td>风险规避伪装成准备</td><td>引用核验和 axe 检查自动化后，不再拿「还没检查完」推迟发布</td><td>D3 准时发</td></tr><tr><td class="nw">17</td><td>比较对象错位</td><td>不和成熟设计系统比全面，只比「状态写得全不全」</td><td>目录对照 Carbon、GOV.UK</td></tr><tr><td class="nw">18</td><td>AI 能力高估</td><td>AI 列的状态由人逐条核对，AI 写的依据必须点开链接确认</td><td>引用 100% 可访问</td></tr><tr><td class="nw">19</td><td>目标漂移</td><td>始终围绕「评审前 10 分钟查缺口」，不扩成设计系统</td><td>新增功能先问是否服务这一刻</td></tr><tr><td class="nw">20</td><td>负面自我对话循环</td><td>7 天数据不好就按止损线停，记录学到的 3 件事</td><td>复盘文档</td></tr></tbody></table></div>
+</section>
+<section id="models" aria-labelledby="h-models">
+<h2 id="h-models">08 思维模型</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th class="nw">#</th><th>模型</th><th>落点</th><th>在哪里看</th></tr></thead><tbody><tr><td class="nw">1</td><td>第一性原理</td><td>04 节 7 问：模式库的基础单元是「一张能检查的卡」</td><td>见 04 节</td></tr><tr><td class="nw">2</td><td>系统思维</td><td>状态、反例、检查项、依据四样互相对应，缺一样卡片就不能发布</td><td>见 05 检索台卡片字段</td></tr><tr><td class="nw">3</td><td>概率思维</td><td>成功线 / 止损线都是建议值，按 7 天数据更新判断</td><td>见 01 ④</td></tr><tr><td class="nw">4</td><td>复利思维</td><td>卡片库 + 检查脚本每月更新，越积越值钱；同时服务 HMI 作品集</td><td>见 04 节第 5 问</td></tr><tr><td class="nw">5</td><td>逆向思维</td><td>每张卡先写「什么时候不要用」和反例</td><td>见每张卡的「反例」栏</td></tr><tr><td class="nw">6</td><td>二阶思维</td><td>全选按钮选中 8,230 条（t4）：一阶是方便，二阶是误操作风险</td><td>见 03 节 TanStack 试跑</td></tr><tr><td class="nw">7</td><td>机会成本</td><td>每天只占 1 小时，HMI 作品集优先</td><td>见 07 节第 9 项</td></tr><tr><td class="nw">8</td><td>边际思维</td><td>第 21 张卡的价值低于把前 20 张的检查项写准</td><td>见 01 ② 首批 10 个主题</td></tr><tr><td class="nw">9</td><td>均值回归</td><td>样章第一篇的数据可能偶然偏高或偏低，看 3 篇合计</td><td>见 01 ④ 成功线</td></tr><tr><td class="nw">10</td><td>帕累托 80/20</td><td>首批 10 个 MVP 主题覆盖最常见的评审问题</td><td>见检索台「MVP 10」</td></tr><tr><td class="nw">11</td><td>奥卡姆剃刀</td><td>不做组件代码和视觉稿，只做卡片 + 线框 + 检查项</td><td>见 01 重写后的需求「不做」</td></tr><tr><td class="nw">12</td><td>证实偏差</td><td>主动找不支持结论的证据：GOV.UK 只有 8/35 写了何时不要用，说明这类内容少，也可能说明需求少</td><td>见 04 节第 3 问</td></tr><tr><td class="nw">13</td><td>认知偏误清单</td><td>07 节 20 项风险逐条给检测信号</td><td>见 07 节</td></tr><tr><td class="nw">14</td><td>峰终定律</td><td>生成结束和停止的那一刻是用户体验的「终」，卡片专门写停止后的状态</td><td>见卡片「流式回答与停止生成」</td></tr><tr><td class="nw">15</td><td>福格行为模型</td><td>缺口清单工具降低「开始检查」的门槛（能力），评审前是触发时刻（提示）</td><td>见 05 缺口清单</td></tr><tr><td class="nw">16</td><td>地图≠疆域</td><td>规范写的和组件实际做的不一样（t3：Ant Design X 加载态没有 aria-busy），所以要实测</td><td>见 03 节 Top 3 第 1 行</td></tr><tr><td class="nw">17</td><td>能力圈</td><td>交互设计、状态梳理、Figma 是能力圈内；法律授权文本、平台运营在圈外，由本人确认</td><td>见 04 节第 7 问</td></tr><tr><td class="nw">18</td><td>囚徒困境</td><td>不靠贬低竞品获客，卡片里不点名批评任何产品</td><td>见 01 ⑤ 风险表</td></tr><tr><td class="nw">19</td><td>代理问题</td><td>买家是团队里的个人，要让他能把清单直接交给开发，所以检查项写成可验收的句子</td><td>见检查项写法</td></tr><tr><td class="nw">20</td><td>反脆弱</td><td>规范更新时，持续更新库反而更有价值；止损后卡片仍是作品集素材</td><td>见 04 节第 6 问</td></tr></tbody></table></div>
+<p>补充：</p>
+<ul><li>状态机思维：每个模式用「正常 → 异常 → 恢复」描述，而不是一张静态图</li><li>可访问性优先（APG / WCAG）：每张卡至少一条可访问性要点，关键模式用 axe 和键盘脚本验证</li><li>人在回路（Human-in-the-loop）：AI 执行写操作前必须确认；转人工是四个必填状态之一</li><li>渐进披露：引用、置信度、详情默认收起，需要时展开</li><li>Jobs-to-be-Done：买家要完成的是「评审前查缺口」，不是「看一本模式书」</li><li>容错设计（Poka-yoke）：批量操作写明范围、提供撤销，减少一次误操作的代价</li></ul>
+</section>
+<section id="rounds" aria-labelledby="h-rounds">
+<h2 id="h-rounds">09 五轮迭代</h2>
+<ul><li>R1 引用链接逐条核验：换成和实测版本一致的 v8 文档 /table/v8/docs/guide/row-selection，标题改为「TanStack Table v8：Row Selection Guide」。（检查：httpFetch 逐条 HEAD（失败再 GET），结果写入 samples/ref-check.json → 首次 18/19 → 现在 19/19 返回 200）</li><li>R2 可运行线框的空状态没被测到：把演示条件改成「金额 &gt; 80,000」（虚构数据最高 75,000），保证能进入空状态；空状态写明是哪个条件导致、去掉后有几条。（检查：node trials/t1_a11y_demos.mjs → 17/17 通过，新增的 empty 页面状态 axe 0 违规）</li><li>R3 整站可访问性：把「逐步播放」移出 tablist，单独放一行；三个分支按钮补 aria-selected。（检查：trials/shot13.mjs 中的 axe（wcag2a/2aa/21aa/22aa） → 1 条违规 → 0）</li><li>R4 移动端版式：卡片正面改为正常文档流撑开高度，背面绝对定位并可滚动；移动端缺口条隐藏产品名输入、按钮缩小；数字卡改为 3 列。（检查：shot13 新增两项：卡片正面 scrollHeight ≤ clientHeight；移动端缺口条高度 ≤ 15% 视口 → 缺口条 70px（8.3%）；20 张卡正面均无裁切；shot13 31/31）</li><li>R5 文案去 AI 味：第三栏改名「在哪里看」，逐条写到具体小节或卡片；破折号改成冒号；「闭环」改为「四样互相对应」。（检查：脚本扫描页面正文（第 09 节本身除外）中的 22 个套话词（赋能、助力、一站式、闭环、破折号、感叹号、已覆盖等） → 套话命中 4 处（破折号 2、闭环 2）→ 0；「已覆盖」20 → 0）</li></ul>
+</section>
+<section id="verify" aria-labelledby="h-verify">
+<h2 id="h-verify">10 价值、有效性与数据验证</h2>
+<h3>这个网站的价值</h3>
+<ul><li>把方向 13 从「整理一份交互模式合集」改写成「评审前 10 分钟能查出缺口的模式卡片库」，并给出 7 天验证方法和止损线。</li><li>提供一个可用的检索台：按 9 个场景或关键词找到 20 张模式卡，翻面看解法、状态、反例、可访问性和 HMI 迁移，两张卡并排对照，勾选自家产品情况后下载缺口清单。</li><li>6 个关键模式做成可运行线框，按 W3C APG 键盘规范实现并用 axe-core 检查，结果文件公开在 trials/。</li><li>每张卡附座舱语音助手的迁移说明，可以直接改写成 HMI 作品集里的「AI 交互状态设计」案例。</li></ul>
+<h3>有效性怎么验证</h3>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>要验证什么</th><th>指标</th><th>数据从哪里来</th><th>当前状态</th></tr></thead><tbody><tr><td>卡片完整</td><td>20 张卡 6 栏 + 检查项全部非空；每张 4 个异常状态</td><td>patterns-data.js 构建时检查</td><td>已实测</td></tr><tr><td>线框可访问</td><td>axe 扫描 4 种页面状态 0 违规；反向对照检出 button-name；键盘与行为 17/17</td><td>trials/t1_out.json</td><td>已实测</td></tr><tr><td>引用可信</td><td>19 条公开规范链接 19/19 返回 200（首次核验 1 条 404，已更换）</td><td>samples/ref-check.json</td><td>已实测</td></tr><tr><td>状态判断有依据</td><td>停止与超时同走 onAbort；全选选中 8,230 条筛选结果；加载态无 aria-busy</td><td>t2 / t3 / t4</td><td>已实测</td></tr><tr><td>买家觉得有用</td><td>样章收藏、「想要完整版」评论数</td><td>平台后台（本人查看）</td><td>未发布</td></tr><tr><td>有人愿意付费</td><td>7 天购买意向 / 成交</td><td>平台后台（本人查看）</td><td>未上架</td></tr></tbody></table></div>
+<h3>必要性怎么判断</h3>
+<ul><li>已知证据（需求原文，邻近外推，第三方榜单「累计已售」口径）：SOOdesign「品牌判断系统 / 品牌方案库」199 元，累计 6,108；设计读心术「36 个设计策略思维模型」199 元，累计 189。</li><li>未知：没有交互模式库的直接成交样本；买家更愿意为卡片、Figma 组件还是检查清单付钱。</li><li>成功线与止损线见 01 ④，都是建议值，不是已验证的市场数据。</li></ul>
+<h3>数据、版权与隐私</h3>
+<ul><li>所有线框都是自己用 SVG 画的，没有使用任何产品截图；示例数据（员工、金额、制度条款）全部虚构。</li><li>规范只给链接和一句话要点，不搬运原文。链接的可访问性在 2026-12-17 上海时间核验。</li><li>卡片里的「标准解法」标明依据；没有公开依据的写成经验做法，不称为行业标准。</li><li>缺口清单在浏览器本地生成，勾选状态只存在本机 localStorage，不上传。</li><li>ant-design/x 试跑的截图只留在本机，不放进仓库。</li></ul>
+<h3>证据口径</h3>
+<ul><li>GitHub 数据取自 2026-12-17 06:03 前（上海时间；samples/raw-info.json 写入于 06:02:58）的查询，Stars 会变化。</li><li>试跑耗时为本机单次运行；无头 Chrome 的结果在不同机器上会有差异。</li><li>定价、倍数和耗时估算都是建议值或推断，已在原处标注。</li></ul>
+</section>
+      </article>
+    </div>
+    <footer class="research-footer">
+      <span>方向 13 · AI 产品与 B 端交互模式库 · 自绘线框，无产品截图；示例数据均为虚构。</span>
+      <span><a href="index.html">回到模式库</a> · <a href="report.md">report.md</a> · <a href="https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library" target="_blank" rel="noopener">GitHub ↗</a></span>
+    </footer>
+  </main>
+</body>
+</html>

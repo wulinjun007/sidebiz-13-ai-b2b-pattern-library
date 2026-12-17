@@ -1,0 +1,422 @@
+{
+ "base": "http://127.0.0.1:8913/",
+ "checked_at": "2026-12-17T16:31:16.494Z",
+ "checks": [
+  {
+   "n": "数据：20 张卡 / 9 场景 / 10 MVP / 每张 4 状态与 ≥3 检查项",
+   "pass": true,
+   "d": {
+    "cards": 20,
+    "scenes": 9,
+    "mvp": 10,
+    "fourStates": true,
+    "projects": 20,
+    "sorted": true,
+    "refs": 19
+   }
+  },
+  {
+   "n": "数据：GitHub 20 项按总分降序；规范链接 19 条",
+   "pass": true,
+   "d": {
+    "cards": 20,
+    "scenes": 9,
+    "mvp": 10,
+    "fourStates": true,
+    "projects": 20,
+    "sorted": true,
+    "refs": 19
+   }
+  },
+  {
+   "n": "首屏渲染 20 张模式卡",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "20 个自绘缩略图已渲染（非空）",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "20 个缩略图有可访问图像名称 + 独立点击热区",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "首屏 Bento 3 张预览",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "场景筛选：批量操作 = 2 张",
+   "pass": true,
+   "d": [
+    "batch-select",
+    "batch-progress"
+   ]
+  },
+  {
+   "n": "场景筛选：MVP 10 = 10 张",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "关键词检索：全选命中批量选择",
+   "pass": true,
+   "d": [
+    "batch-select"
+   ]
+  },
+  {
+   "n": "无结果提示与建议词",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "清除筛选后恢复 20 张",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "顶栏搜索：聚焦搜索框",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "axe index 0 违规",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "首屏底部缺口按钮初始隐藏",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "详情抽屉：打开、标题、焦点进入、背景 inert",
+   "pass": true,
+   "d": {
+    "open": true,
+    "cls": "sheet-root is-open",
+    "title": "流式回答与停止生成",
+    "focusIn": true,
+    "role": "dialog",
+    "modal": "true",
+    "inert": true,
+    "states": 4,
+    "sol": 4
+   }
+  },
+  {
+   "n": "详情抽屉：4 个异常状态 + 标准解法",
+   "pass": true,
+   "d": {
+    "open": true,
+    "cls": "sheet-root is-open",
+    "title": "流式回答与停止生成",
+    "focusIn": true,
+    "role": "dialog",
+    "modal": "true",
+    "inert": true,
+    "states": 4,
+    "sol": 4
+   }
+  },
+  {
+   "n": "axe detail 0 违规",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "详情标记「缺失」：计数、卡片标记、底部条同步",
+   "pass": true,
+   "d": {
+    "top": "1 / 20",
+    "mark": "缺失",
+    "dock": true
+   }
+  },
+  {
+   "n": "详情上一张 / 下一张：切到下一张卡",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "详情「加入对照」：aria-pressed=true",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "Esc 关闭详情并把焦点还给触发按钮",
+   "pass": true,
+   "d": {
+    "hidden": true,
+    "focus": "pcard-visual-hit",
+    "cmp": [
+     "chat-followup"
+    ]
+   }
+  },
+  {
+   "n": "对照：底部条出现 2 张并可并排",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "对照抽屉：两张并排、7 组字段",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "axe compare 0 违规",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "缺口抽屉：标题与概览",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "缺口清单：逐张标记同步到状态与概览",
+   "pass": true,
+   "d": {
+    "counts": "4\n/ 20 已标注\n缺失\n2\n已具备\n1\n不适用\n1\n未标注\n16",
+    "marks": {
+     "chat-stream": "缺失",
+     "batch-select": "缺失",
+     "table-filter": "已具备",
+     "empty-kb": "不适用"
+    }
+   }
+  },
+  {
+   "n": "axe gap 0 违规",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "下载 .md：产品名、缺失 2 张、检查项与依据链接",
+   "pass": true,
+   "d": {
+    "file": "pattern-gap-list-2026-12-18.md",
+    "bytes": 1966
+   }
+  },
+  {
+   "n": "下载 .csv：21 行（含表头）且含中文表头",
+   "pass": true,
+   "d": {
+    "lines": 21
+   }
+  },
+  {
+   "n": "刷新后标注保留（localStorage）",
+   "pass": true,
+   "d": {
+    "top": "4 / 20",
+    "mark": "缺失",
+    "state": {
+     "scene": "全部",
+     "marks": {
+      "chat-stream": "缺失",
+      "batch-select": "缺失",
+      "table-filter": "已具备",
+      "empty-kb": "不适用"
+     },
+     "cmp": [],
+     "productName": "报销助手"
+    }
+   }
+  },
+  {
+   "n": "刷新后产品名保留",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "清空标注：状态与计数归零",
+   "pass": true,
+   "d": {
+    "n": 0,
+    "top": "0 / 20",
+    "donut": "0"
+   }
+  },
+  {
+   "n": "GitHub 项目：3 张领奖台 + 17 行列表",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "GitHub 项目：折叠面板可展开",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "全球参考：8 张来源卡（含 4 个组件文档）",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "页面锚点无断链",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "研究档案：10 节、14 张表、宽表可键盘滚动",
+   "pass": true,
+   "d": {
+    "sections": 10,
+    "tables": 14,
+    "h2": 10,
+    "badScroll": true
+   }
+  },
+  {
+   "n": "研究档案：#github 锚点存在",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "axe research 0 违规",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "线框页：4 个容器、6 个模式",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "线框页：初始筛选 8 条、本页 5 行",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "线框页：全选本页后可扩到全部筛选结果",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "axe demos 0 违规",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "线框页：确认弹窗打开、焦点进入、背景 inert",
+   "pass": true,
+   "d": {
+    "open": true,
+    "focus": "dlgT",
+    "inert": true
+   }
+  },
+  {
+   "n": "axe demos-modal 0 违规",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "线框页：Esc 关闭弹窗并还焦点",
+   "pass": true,
+   "d": {}
+  },
+  {
+   "n": "桌面端无页面错误、无 4xx/5xx 资源",
+   "pass": true,
+   "d": {
+    "errs": [],
+    "bad": []
+   }
+  },
+  {
+   "n": "移动端 390：无横向溢出、20 张卡、隐藏 ⌘K 提示",
+   "pass": true,
+   "d": {
+    "sw": 390,
+    "iw": 390,
+    "cards": 20,
+    "kbd": "none"
+   }
+  },
+  {
+   "n": "移动端详情：全屏抽屉贴合视口",
+   "pass": true,
+   "d": {
+    "w": 390,
+    "h": 844,
+    "iw": 390,
+    "ih": 844,
+    "title": "流式回答与停止生成"
+   }
+  },
+  {
+   "n": "移动端 GitHub 榜：无横向溢出、3 张领奖台卡",
+   "pass": true,
+   "d": {
+    "sw": 390,
+    "cards": 3
+   }
+  },
+  {
+   "n": "移动端研究档案：无横向溢出",
+   "pass": true,
+   "d": {
+    "mrs": 390
+   }
+  },
+  {
+   "n": "移动端线框页：无横向溢出、4 个容器",
+   "pass": true,
+   "d": {
+    "sw": 390,
+    "demos": 4
+   }
+  },
+  {
+   "n": "移动端无页面错误",
+   "pass": true,
+   "d": []
+  },
+  {
+   "n": "prefers-reduced-motion：取消平滑滚动与过渡",
+   "pass": true,
+   "d": {
+    "rm": {
+     "scroll": "auto",
+     "cardAnim": "1e-06s",
+     "panelTrans": ""
+    },
+    "rpOpen": {
+     "open": true,
+     "trans": "1e-06s"
+    }
+   }
+  }
+ ],
+ "axe": {
+  "index": [],
+  "detail": [],
+  "compare": [],
+  "gap": [],
+  "research": [],
+  "demos": [],
+  "demos-modal": []
+ },
+ "pageErrors": [],
+ "summary": {
+  "total": 54,
+  "passed": 54,
+  "axe": {
+   "index": 0,
+   "detail": 0,
+   "compare": 0,
+   "gap": 0,
+   "research": 0,
+   "demos": 0,
+   "demos-modal": 0
+  }
+ }
+}

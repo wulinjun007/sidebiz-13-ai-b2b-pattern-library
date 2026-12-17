@@ -1,28 +1,151 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>13 · 可运行线框（6 个模式）</title><link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css"></head><body>
-<main><section><div class="drawer"><header class="sh"><span class="no">DEMO</span><div><h1 style="font-size:30px">可运行线框：6 个模式</h1><p class="lead">自制线框，数据全部虚构。每个线框都按 WAI-ARIA APG 的键盘规范实现，并用 axe-core 扫描（trials/t1）。<a href="index.html#tool">回到检索台</a></p></div></header>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>13 · 可运行线框（6 个模式）</title>
+  <meta name="description" content="6 个可运行的 AI 产品与 B 端交互线框：流式停止、行内引用、执行前确认、批量选择、筛选条件、无结果空状态。按 WAI-ARIA APG 键盘规范实现，axe-core 扫描 0 违规。">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="demo-body">
+  <header class="topbar is-scrolled">
+    <div class="topbar-in">
+      <a class="top-brand" href="index.html" style="display:flex" aria-label="回到 Pattern 13 首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <b>Pattern 13</b>
+      </a>
+      <nav class="top-links" aria-label="页面目录">
+        <a href="index.html#gallery">模式库</a>
+        <a href="index.html#states">四个状态</a>
+        <a href="index.html#repos">GitHub 20</a>
+        <a href="index.html#refs">全球参考</a>
+        <a href="demos.html" class="is-active">线框</a>
+        <a href="research.html">档案</a>
+      </nav>
+      <div class="top-actions">
+        <a class="top-btn" href="index.html#gallery" style="text-decoration:none">← 回到模式库</a>
+      </div>
+    </div>
+  </header>
 
-<div class="demo" id="d-stream"><h2 style="font-size:18px">1 流式回答与停止生成</h2>
-<div class="chatlog" id="answer"></div>
-<p class="status-line" id="streamStatus" aria-live="polite"></p>
-<p><button class="btn" id="sendBtn" type="button">发送：报销怎么审批？</button> <button class="btn ghost" id="contBtn" type="button" hidden>继续生成</button> <label class="small"><input type="checkbox" id="slowCk"> 模拟首字超时</label></p></div>
+  <main class="wrap demo-page">
+    <div class="demo-top">
+      <a class="demo-back" href="index.html">← Pattern 13 · 交互模式库</a>
+      <div class="demo-top-links">
+        <a href="index.html#gallery">20 张模式卡</a>
+        <a href="research.html">研究档案</a>
+        <a href="https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+      </div>
+    </div>
 
-<div class="demo" id="d-cite"><h2 style="font-size:18px">2 行内引用与来源面板</h2>
-<p>超过五万元的报销需要二级审批<button class="cite" type="button" aria-expanded="false" aria-controls="src1" id="c1">来源 1</button>，审批结果在两个工作日内通知<button class="cite" type="button" aria-expanded="false" aria-controls="src2" id="c2">来源 2</button>。</p>
-<div id="src1" hidden class="banner">[1] 报销管理办法（虚构）§4.2：单笔超过 50,000 元，由部门负责人和财务负责人依次审批。</div>
-<div id="src2" hidden class="banner">[2] 审批时效说明（虚构）：审批节点停留超过 2 个工作日，系统提醒申请人可催办。</div></div>
+    <section class="demo-hero" aria-labelledby="demoTitle">
+      <p class="eyebrow"><span class="pulse"></span>LIVE WIREFRAMES · 6 个模式</p>
+      <h1 id="demoTitle">能点、能按键、<br>能扫的 6 个线框。</h1>
+      <p>自制线框，数据全部虚构，没有使用任何产品截图。每个线框都按 WAI-ARIA APG 的键盘规范实现，并用 axe-core 扫描；键盘与行为检查 17/17，axe 0 违规（trials/t1）。</p>
+      <div class="demo-facts">
+        <span><b>6</b> 个可运行模式</span>
+        <span><b>17 / 17</b> 键盘与行为检查</span>
+        <span><b>0</b> axe 违规</span>
+        <span><b>4</b> 个页面状态扫描</span>
+      </div>
+    </section>
 
-<div class="demo" id="d-approve"><h2 style="font-size:18px">3 AI 执行操作前的人工确认（模态对话框）</h2>
-<p>AI 建议：为 3 位员工创建报销工单。</p><button class="btn" id="openDlg" type="button">查看并确认操作</button>
-<p class="status-line" id="approveStatus" role="status"></p></div>
+    <div class="demo-layout">
+      <section class="demo demo-card demo-card--wide" id="d-stream" aria-labelledby="d-stream-title">
+        <div class="demo-head">
+          <span class="demo-num">01</span>
+          <div>
+            <h2 id="d-stream-title">流式回答与停止生成</h2>
+            <p>发送后 1 秒内给状态；生成中同一位置变成「停止」；停止后保留已生成内容。勾选「模拟首字超时」，对比超时与主动停止的提示差异。</p>
+          </div>
+        </div>
+        <div class="demo-panel">
+          <div class="chatlog" id="answer" role="log" aria-label="回答内容"></div>
+          <p class="status-line" id="streamStatus" aria-live="polite"></p>
+          <div class="demo-actions">
+            <button class="btn" id="sendBtn" type="button">发送：报销怎么审批？</button>
+            <button class="btn ghost" id="contBtn" type="button" hidden>继续生成</button>
+            <label class="small demo-check"><input type="checkbox" id="slowCk"> 模拟首字超时</label>
+          </div>
+        </div>
+      </section>
 
-<div class="demo" id="d-batch"><h2 style="font-size:18px">4 批量选择与范围说明 + 5 筛选条件</h2>
-<div id="chips" aria-label="已生效的筛选"></div>
-<p class="status-line" id="count" aria-live="polite"></p>
-<div class="banner" id="selBanner" hidden></div>
-<table><caption class="small" style="text-align:left">待审批报销（虚构数据）</caption><thead><tr><th scope="col"><input type="checkbox" id="pageAll" aria-label="选择本页全部"></th><th scope="col">申请人</th><th scope="col">部门</th><th scope="col">金额</th></tr></thead><tbody id="tb"></tbody></table>
-<p><button class="btn" id="batchOk" type="button" disabled>批量通过</button> <button class="btn ghost" id="addFilter" type="button">加筛选：金额 &gt; 80,000</button></p>
-<div id="empty" hidden class="banner" role="status"></div></div>
-</div></section></main>
-<div id="modalRoot"></div>
-<script src="demos.js"></script></body></html>
+      <section class="demo demo-card" id="d-cite" aria-labelledby="d-cite-title">
+        <div class="demo-head">
+          <span class="demo-num">02</span>
+          <div>
+            <h2 id="d-cite-title">行内引用与来源面板</h2>
+            <p>引用角标是按钮，用 aria-expanded 表示来源面板是否展开；展开后在同一区域显示原文，不跳页、不丢上下文。</p>
+          </div>
+        </div>
+        <div class="demo-panel">
+          <p class="demo-text">超过五万元的报销需要二级审批<button class="cite" type="button" aria-expanded="false" aria-controls="src1" id="c1">来源 1</button>，审批结果在两个工作日内通知<button class="cite" type="button" aria-expanded="false" aria-controls="src2" id="c2">来源 2</button>。</p>
+          <div id="src1" hidden class="banner">[1] 报销管理办法（虚构）§4.2：单笔超过 50,000 元，由部门负责人和财务负责人依次审批。</div>
+          <div id="src2" hidden class="banner">[2] 审批时效说明（虚构）：审批节点停留超过 2 个工作日，系统提醒申请人可催办。</div>
+        </div>
+      </section>
+
+      <section class="demo demo-card" id="d-approve" aria-labelledby="d-approve-title">
+        <div class="demo-head">
+          <span class="demo-num">03</span>
+          <div>
+            <h2 id="d-approve-title">AI 执行操作前的人工确认</h2>
+            <p>模态对话框按 APG Dialog 规范：打开后焦点进入、Tab 循环不出框、Esc 关闭、关闭后焦点回到触发按钮。</p>
+          </div>
+        </div>
+        <div class="demo-panel">
+          <p class="demo-text">AI 建议：为 3 位员工创建报销工单。</p>
+          <div class="demo-actions">
+            <button class="btn" id="openDlg" type="button">查看并确认操作</button>
+          </div>
+          <p class="status-line" id="approveStatus" role="status"></p>
+        </div>
+      </section>
+
+      <section class="demo demo-card demo-card--wide" id="d-batch" aria-labelledby="d-batch-title">
+        <div class="demo-head">
+          <span class="demo-num">04–06</span>
+          <div>
+            <h2 id="d-batch-title">批量选择与范围说明 · 筛选条件 · 无结果空状态</h2>
+            <p>筛选条件可见、可清除；全选只作用于当前筛选结果；点「加筛选：金额 &gt; 80,000」进入无结果空状态，并说明是哪个条件导致。</p>
+          </div>
+        </div>
+        <div class="demo-panel">
+          <div id="chips" aria-label="已生效的筛选"></div>
+          <p class="status-line" id="count" aria-live="polite"></p>
+          <div class="banner" id="selBanner" hidden></div>
+          <div class="demo-table-wrap">
+            <table>
+              <caption>待审批报销（虚构数据）</caption>
+              <thead>
+                <tr>
+                  <th scope="col"><input type="checkbox" id="pageAll" aria-label="选择本页全部"></th>
+                  <th scope="col">申请人</th>
+                  <th scope="col">部门</th>
+                  <th scope="col">金额</th>
+                </tr>
+              </thead>
+              <tbody id="tb"></tbody>
+            </table>
+          </div>
+          <div class="demo-actions">
+            <button class="btn" id="batchOk" type="button" disabled>批量通过</button>
+            <button class="btn ghost" id="addFilter" type="button">加筛选：金额 &gt; 80,000</button>
+          </div>
+          <div id="empty" hidden class="banner" role="status"></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="demo-footer">
+      <span>线框全部自绘，示例数据与姓名均为虚构；规范仅作引用。</span>
+      <span><a href="index.html#gallery">回到 20 张模式卡 →</a></span>
+    </footer>
+  </main>
+
+  <div id="modalRoot"></div>
+  <script src="demos.js"></script>
+</body>
+</html>

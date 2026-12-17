@@ -1,12 +1,13 @@
 // t3：ant-design/x 组件在本机 Chrome 渲染：读回各生成状态的 DOM（加载、打字、出错、中止、思考链、引用来源），点击 Sender 的停止按钮，并用 axe-core 做可访问性扫描
 import { chromium } from 'playwright-core';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 const t0 = Date.now();
 execFileSync('node_modules/.bin/esbuild', ['t3_app.jsx', '--bundle', '--minify', '--format=iife', '--jsx=automatic', '--define:process.env.NODE_ENV="production"', '--outfile=out/t3_bundle.js', '--log-level=error']);
 const bundleMs = Date.now() - t0;
 const AXE = readFileSync('node_modules/axe-core/axe.min.js', 'utf8');
-const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+const CHROME = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find(p => existsSync(p));
+const b = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
 const p = await b.newPage({ viewport: { width: 900, height: 1200 } }); const errs = [];
 p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
 await p.setContent('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>t3</title></head><body><div id="root"></div></body></html>');
